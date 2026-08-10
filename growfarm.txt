@@ -1,0 +1,79 @@
+
+requirements : 
+1.welcome 
+2.how can i help you 
+
+3.options :
+    1.Ask Question (RAG pipeline) :
+        1.giving answer in 3-4 lines in by default
+        2.if he choose explain more then explain in more
+
+    2.Knowledge About the crop (RAG pipeline):
+        1.taking input of the crop name and time line about the crop
+
+    3.Soil Information (we will give some terms as some Information for the input) :
+        1.take inputs like farming terns percentage 
+
+4.Save History
+5.Output
+
+Give me structured data for wheat crop: variety types, sowing season, soil type, water requirement, common diseases, fertilizer 
+and if we want to taken multiple crops then which crops can grow with the other crops or which does not and why , and whole crop Information and give in structuredformat of give each crop to special section.
+Cereals/Millets
+Jowar
+Bajra
+Rice
+Wheat
+Maize
+Ragi
+
+Pulses
+Tur
+Gram
+Urad
+Moong
+Matki
+
+Oilseeds
+Groundnut
+Soybean
+Safflower
+Sunflower
+Sesame
+
+Cash Crops
+Sugarcane
+Cotton
+Turmeric
+
+Fruits
+Grapes
+Pomegranate
+Mango
+Banana
+Guava
+Custard Apple
+Cashew
+
+Vegetables
+Onion
+Tomato
+Potato
+Cabbage
+Cauliflower
+Brinjal
+Chilli
+Okra (Bhindi)
+Cucumber 
+
+Prompts : {
+    give all names only and its type like it vegetable, Cereals/Millets ,fruits taken in east maharashtra acording to its wather conditions 
+    give all names only and its type like it vegetable, Cereals/Millets ,fruits taken in south maharashtra acording to its wather conditions 
+    give all names only and its type like it vegetable, Cereals/Millets ,fruits taken in north maharashtra acording to its wather conditions 
+}
+
+Prompt For Information in txt  : {
+    Give me structured data for wheat crop: variety types, sowing season, soil type, water requirement, common diseases, fertilizer 
+    and if we want to taken multiple crops then which crops can grow with the other crops or which does not and why , and whole crop 
+    Information and give in structuredformat of give each crop to special section.
+}

@@ -1,0 +1,2235 @@
+=========================================================
+   CROP INFORMATION - EAST MAHARASHTRA (VIDARBHA REGION)
+=========================================================
+
+#########################################################
+CATEGORY: CEREALS / MILLETS
+#########################################################
+
+---------------------------------------------------------
+CROP: WHEAT
+---------------------------------------------------------
+Variety Types      : NIAW-34, HD-2189, HD-2987, AKAW-4627, Lokwan, GW-322, MP-3288 (irrigated & rainfed types)
+Sowing Season       : Rabi (Oct - Nov, after monsoon withdrawal)
+Harvest Season      : Feb - March
+Soil Type           : Black cotton soil (medium-deep), well drained, pH 6.5-7.5
+Water Requirement   : Moderate-High; 4-6 irrigations (crown root, tillering, flowering, grain filling stages)
+Common Diseases     : Rust (yellow/brown/black), Karnal bunt, Loose smut, Powdery mildew
+Common Pests        : Aphids, Termites, Armyworm
+Fertilizer (NPK)    : 120:60:40 kg/ha (N in split doses - basal + top dressing at tillering)
+Good Companion Crops: Gram (Chana), Mustard (as border/mixed crop) - different root depth, low competition
+Avoid Growing With  : Sugarcane, Rice (both heavy water users, conflicting irrigation schedule with wheat's dry rabi need)
+Reason              : Wheat needs dry, cool conditions with controlled irrigation; rice/sugarcane need standing water which causes waterlogging and root rot in wheat.
+
+---------------------------------------------------------
+CROP: JOWAR (SORGHUM)
+---------------------------------------------------------
+Variety Types      : CSH-16, CSH-25, Phule Vasudha, Phule Yashoda (Kharif); M-35-1, Phule Anuradha (Rabi)
+Sowing Season       : Kharif (June-July) and Rabi (Sept-Oct)
+Harvest Season      : Kharif - Oct; Rabi - Feb-March
+Soil Type           : Medium to deep black soil, well drained
+Water Requirement   : Low-Moderate (drought tolerant); 2-3 irrigations if rabi
+Common Diseases     : Grain mold, Charcoal rot, Downy mildew, Anthracnose
+Common Pests        : Shoot fly, Stem borer, Earhead midge
+Fertilizer (NPK)    : 80:40:40 kg/ha (hybrid); 60:30:30 kg/ha (local)
+Good Companion Crops: Tur (Pigeon pea), Moong, Urad - legumes fix nitrogen, jowar gives support structure
+Avoid Growing With  : Maize (same family - Poaceae, compete for same nutrients & prone to same pests like stem borer/fall armyworm)
+Reason              : Same crop family causes nutrient competition, shared pest/disease buildup in soil, and cross-pollination issues.
+
+---------------------------------------------------------
+CROP: BAJRA (PEARL MILLET)
+---------------------------------------------------------
+Variety Types      : Shraddha, Saburi, ICTP-8203, HHB-67, Proagro-9444
+Sowing Season       : Kharif (June-July), needs less rainfall than jowar
+Harvest Season      : Sept-Oct
+Soil Type           : Light sandy loam to medium soil, tolerates poor/marginal soil, well drained
+Water Requirement   : Low (most drought-hardy cereal); rainfed mostly
+Common Diseases     : Downy mildew (green ear disease), Ergot, Smut
+Common Pests        : Shoot fly, Stem borer, Blister beetle
+Fertilizer (NPK)    : 60:30:20 kg/ha
+Good Companion Crops: Moong, Cowpea, Groundnut (intercropped in rows) - legumes improve soil nitrogen
+Avoid Growing With  : Jowar, Maize (same cereal family, competition + shared pest risk)
+Reason              : Grass-family crops compete heavily for nitrogen and sunlight if grown together.
+
+---------------------------------------------------------
+CROP: RICE (PADDY)
+---------------------------------------------------------
+Variety Types      : Sindhu, Karjat-3, Poornima, PKV Khamang, Ratnagiri-24 (used in Bhandara, Gondia, Chandrapur, Gadchiroli belt)
+Sowing Season       : Kharif (June - transplanting in July)
+Harvest Season      : Oct - Nov
+Soil Type           : Clayey/clay-loam, water-retentive soil, low permeability preferred
+Water Requirement   : Very High; standing water 5-10 cm needed most of duration
+Common Diseases     : Blast, Bacterial leaf blight, Sheath blight, Brown spot
+Common Pests        : Stem borer, Leaf folder, Gall midge, Brown plant hopper
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Azolla (bio-fertilizer, grown in same flooded field), fish farming (rice-fish system)
+Avoid Growing With  : Wheat, Gram, Tur in same field/season (opposite water needs - rice needs flooding, others need dry soil)
+Reason              : Waterlogging from rice fields damages dryland crop roots; only works in rotation, not intercropping.
+
+---------------------------------------------------------
+CROP: MAIZE
+---------------------------------------------------------
+Variety Types      : African Tall, DHM-117, PKV Makka, Bio-9637 (hybrid), Ganga-5
+Sowing Season       : Kharif (June-July); also grown in Rabi/summer with irrigation
+Harvest Season      : Sept-Oct (kharif)
+Soil Type           : Well-drained loamy to black soil, pH 5.5-7.5
+Water Requirement   : Moderate; sensitive to both drought and waterlogging
+Common Diseases     : Turcicum leaf blight, Downy mildew, Stalk rot
+Common Pests        : Fall armyworm, Stem borer, Shoot fly
+Fertilizer (NPK)    : 120:60:40 kg/ha
+Good Companion Crops: Legumes - Urad, Moong, Soybean (classic maize-legume intercropping, nitrogen fixation benefit)
+Avoid Growing With  : Jowar, Bajra (same family - competition, shared armyworm/stem borer pest pressure)
+Reason              : Cereal-cereal intercropping increases pest carryover and nutrient stress; cereal-legume combos work far better.
+
+#########################################################
+CATEGORY: PULSES
+#########################################################
+
+---------------------------------------------------------
+CROP: TUR (PIGEON PEA / ARHAR)
+---------------------------------------------------------
+Variety Types      : BDN-711, BDN-716, ICPL-87119 (Asha), Vipula, PKV Tara
+Sowing Season       : Kharif (June-July), long duration crop (5-7 months)
+Harvest Season      : Dec - Feb
+Soil Type           : Medium to deep black soil, well drained, deep-rooted crop
+Water Requirement   : Low-Moderate (rainfed mostly, drought tolerant once established)
+Common Diseases     : Fusarium wilt, Sterility mosaic disease
+Common Pests        : Pod borer (Helicoverpa), Pod fly
+Fertilizer (NPK)    : 25:50:30 kg/ha (low N since it's a nitrogen fixer)
+Good Companion Crops: Soybean, Jowar, Bajra, Moong, Urad (very common intercrop as tur is slow-growing/tall, others fill gaps)
+Avoid Growing With  : Another deep-rooted long duration legume like Gram in same season (root zone competition)
+Reason              : Tur being nitrogen-fixing benefits cereals sown alongside; competing with another slow long-duration pulse gives no complementary advantage.
+
+---------------------------------------------------------
+CROP: MOONG (GREEN GRAM)
+---------------------------------------------------------
+Variety Types      : BM-4, BPMR-145, Vaibhav, Kopergaon, PKV Green Gold
+Sowing Season       : Kharif (June-July) & Summer (March-April, short duration ~60-65 days)
+Harvest Season       : Sept (kharif) / May-June (summer)
+Soil Type           : Well-drained sandy loam to medium black soil
+Water Requirement   : Low; sensitive to waterlogging
+Common Diseases     : Yellow mosaic virus, Powdery mildew, Cercospora leaf spot
+Common Pests        : Whitefly, Aphids, Pod borer
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Jowar, Bajra, Maize, Cotton (short duration filler crop between rows)
+Avoid Growing With  : Urad in same plot at same density (same niche/nutrient competitors, no added benefit)
+Reason              : Both are short-duration, similar-need legumes - little complementary value, better rotated than intercropped together.
+
+---------------------------------------------------------
+CROP: URAD (BLACK GRAM)
+---------------------------------------------------------
+Variety Types      : TAU-1, PDU-1, BDU-1, PKV Uttara, AKU-15
+Sowing Season       : Kharif (June-July)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained loamy soil, moderate fertility
+Water Requirement   : Low-Moderate
+Common Diseases     : Yellow mosaic virus, Leaf crinkle, Powdery mildew
+Common Pests        : Whitefly, Aphids, Thrips
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Cotton, Jowar, Maize (grown between rows as short-duration legume)
+Avoid Growing With  : Moong (same reason as above - overlapping niche)
+Reason              : Same crop duration & similar pest (yellow mosaic virus) increases disease spread risk if grown adjacent in dense mix.
+
+---------------------------------------------------------
+CROP: GRAM (CHANA / CHICKPEA)
+---------------------------------------------------------
+Variety Types      : Vijay, Vishal, Digvijay, JAKI-9218, PKV Kabuli-2
+Sowing Season       : Rabi (Oct-Nov)
+Harvest Season      : Feb-March
+Soil Type           : Medium-deep black soil, well drained, retains residual moisture
+Water Requirement   : Low (mostly grown on residual soil moisture, 1-2 irrigations if needed)
+Common Diseases     : Fusarium wilt, Ascochyta blight, Root rot
+Common Pests        : Pod borer (Helicoverpa armigera) - major pest
+Fertilizer (NPK)    : 25:50:20 kg/ha
+Good Companion Crops: Wheat, Mustard, Safflower (rabi season mixed cropping - different canopy heights)
+Avoid Growing With  : Rice, Sugarcane residual-moisture fields (too wet for gram's dry soil requirement)
+Reason              : Gram is highly sensitive to excess soil moisture, leading to root rot; needs dry rabi conditions.
+
+#########################################################
+CATEGORY: CASH CROPS
+#########################################################
+
+---------------------------------------------------------
+CROP: COTTON
+---------------------------------------------------------
+Variety Types      : Bt Cotton hybrids (RCH-2, Ankur-3028, Bunny Bt), Non-Bt: AKA-8401, PKV Rajat
+Sowing Season       : Kharif (May end - June, before monsoon onset with pre-monsoon irrigation)
+Harvest Season      : Oct - Jan (multiple pickings)
+Soil Type           : Deep black cotton soil (regur), high water retention capacity, pH 6.5-8.0
+Water Requirement   : Moderate-High; sensitive to both drought and waterlogging at flowering
+Common Diseases     : Bacterial blight, Wilt, Leaf curl virus (via whitefly), Root rot
+Common Pests        : Bollworm (Pink, American, Spotted), Whitefly, Jassids, Thrips
+Fertilizer (NPK)    : 100:50:50 kg/ha (split doses)
+Good Companion Crops: Moong, Urad, Soybean (intercrop in initial 60-70 days before cotton canopy closes)
+Avoid Growing With  : Okra/Bhindi nearby (same family Malvaceae - shares whitefly, jassids, and bollworm pests heavily)
+Reason              : Same family crops act as pest bridges/reservoirs, increasing infestation pressure on both.
+
+---------------------------------------------------------
+CROP: SOYBEAN
+---------------------------------------------------------
+Variety Types      : JS-335, JS-9560, MAUS-71, MACS-1188, DS-228
+Sowing Season       : Kharif (June-July, with monsoon onset)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained medium-black soil, pH 6.0-7.5
+Water Requirement   : Moderate; very sensitive to waterlogging especially at germination
+Common Diseases     : Yellow mosaic virus, Rhizoctonia root rot, Rust
+Common Pests        : Stem fly, Girdle beetle, Defoliators (Semilooper, Tobacco caterpillar)
+Fertilizer (NPK)    : 30:60:30 kg/ha (low N, nitrogen-fixing crop)
+Good Companion Crops: Tur (very common Vidarbha combo, e.g. 6:2 or 4:2 row ratio), Maize
+Avoid Growing With  : Cotton in same row system (differing growth duration & competing canopy causes shading issues)
+Reason              : Cotton grows much taller/longer duration and shades out soybean; better as separate strips or rotation, not close intercrop.
+
+---------------------------------------------------------
+CROP: SUGARCANE
+---------------------------------------------------------
+Variety Types      : Co-86032, CoM-0265, Co-94012, CoVSI-9805
+Sowing Season       : Year-round possible; best - Jan-Feb (Suru) or Oct (Adsali)
+Harvest Season      : 10-12 months after planting
+Soil Type           : Deep, fertile, well-drained loamy to clay-loam soil, high water retention
+Water Requirement   : Very High (needs assured irrigation - not ideal for rain-dependent Vidarbha areas, only near canals/wells)
+Common Diseases     : Red rot, Smut, Wilt
+Common Pests        : Early shoot borer, Top borer, Pyrilla
+Fertilizer (NPK)    : 250:115:115 kg/ha
+Good Companion Crops: Onion, Coriander, Potato, Moong (as short-duration intercrop in early growth stage - wide row spacing allows it)
+Avoid Growing With  : Any other tall, long-duration crop like cotton or tur (competes for light and heavy water, unmanageable overlap)
+Reason              : Sugarcane's long 10-12 month cycle and heavy water demand overwhelms crops with different water/light needs; only short filler crops work.
+
+---------------------------------------------------------
+CROP: ORANGE (NAGPUR MANDARIN)
+---------------------------------------------------------
+Variety Types      : Nagpur Mandarin (main), Khasi Mandarin
+Sowing Season       : Planting - June-July (monsoon) or Feb-March, tree crop (perennial)
+Harvest Season      : Ambia bahar - Nov-Jan; Mrig bahar - Oct-Dec (two flowering/harvest cycles)
+Soil Type           : Well-drained medium black to sandy loam, pH 6.5-7.5 (avoid heavy clay - causes root rot)
+Water Requirement   : Moderate, drip irrigation preferred, sensitive to waterlogging
+Common Diseases     : Citrus canker, Gummosis, Root rot (Phytophthora), Greening disease (Huanglongbing)
+Common Pests        : Citrus psylla, Leaf miner, Fruit sucking moth, Mites
+Fertilizer (NPK)    : 600:200:200 g/tree/year (mature tree, split doses)
+Good Companion Crops: Moong, Urad, Gram (as intercrop in initial 3-4 years before canopy spreads, gives farmer interim income)
+Avoid Growing With  : Guava nearby (both citrus/related pests overlap - fruit fly problem shared; also heavy root competition if too close)
+Reason              : Orchard spacing needs are large; overlapping fruit-fly-attracting trees close together increases pest load.
+
+#########################################################
+CATEGORY: VEGETABLES
+#########################################################
+
+---------------------------------------------------------
+CROP: BRINJAL (EGGPLANT)
+---------------------------------------------------------
+Variety Types      : Krishna, Pragati, Manjari Gota, Phule Arjun (hybrid)
+Sowing Season       : Year-round (Kharif - June, Rabi - Oct, Summer - Feb)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, frequent light irrigation
+Common Diseases     : Bacterial wilt, Fruit rot, Little leaf disease
+Common Pests        : Fruit & shoot borer (major), Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander, Marigold (marigold repels nematodes/pests naturally)
+Avoid Growing With  : Tomato, Chilli (same family Solanaceae - shares wilt disease & fruit borer pests)
+Reason              : Same-family crops build up shared soil pathogens (bacterial wilt) and pest populations rapidly.
+
+---------------------------------------------------------
+CROP: TOMATO
+---------------------------------------------------------
+Variety Types      : Bhagyashree, Dhanashree, Abhinav, hybrid: Rakshak, Ankur-14
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov) - most common season, Summer (Jan-Feb)
+Soil Type           : Well-drained sandy loam to medium black soil, pH 6.0-7.0
+Water Requirement   : Moderate, regular light irrigation, avoid waterlogging
+Common Diseases     : Early/Late blight, Bacterial wilt, Leaf curl virus
+Common Pests        : Fruit borer, Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Garlic, Coriander, Marigold (pest-repelling companions)
+Avoid Growing With  : Brinjal, Chilli, Potato (same Solanaceae family - wilt/blight cross-infection risk)
+Reason              : Shared fungal/bacterial pathogens and similar pest profile increase disease spread when grown together.
+
+---------------------------------------------------------
+CROP: ONION
+---------------------------------------------------------
+Variety Types      : N-53, Bhima Super, Bhima Red, Agrifound Light Red
+Sowing Season       : Kharif (June), Late Kharif (Sept), Rabi (Nov-Dec, main season)
+Soil Type           : Well-drained loamy soil, pH 6.0-7.5, avoid heavy clay
+Water Requirement   : Moderate, light frequent irrigation, sensitive to waterlogging
+Common Diseases     : Purple blotch, Downy mildew, Basal rot
+Common Pests        : Thrips (major pest), Onion maggot
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Tomato, Brinjal, Cabbage (natural pest-repellent companion for many vegetables)
+Avoid Growing With  : Beans/legume vegetables close by (alliums can suppress legume growth/nodulation)
+Reason              : Onion root exudates can inhibit rhizobium bacteria needed for legume nitrogen fixation.
+
+---------------------------------------------------------
+CROP: CHILLI
+---------------------------------------------------------
+Variety Types      : Jwala, Byadgi, Phule Mukta, Agnirekha
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov)
+Soil Type           : Well-drained sandy loam to black soil, pH 6.0-7.0
+Water Requirement   : Moderate, sensitive to both drought and waterlogging
+Common Diseases     : Leaf curl virus, Anthracnose (fruit rot), Powdery mildew
+Common Pests        : Thrips, Mites, Fruit borer
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander, Marigold
+Avoid Growing With  : Tomato, Brinjal, Potato (Solanaceae family - shared virus/pest issues)
+Reason              : Same reason as tomato/brinjal - family-level pest and disease overlap.
+
+---------------------------------------------------------
+CROP: OKRA (BHINDI / LADY'S FINGER)
+---------------------------------------------------------
+Variety Types      : Parbhani Kranti, Phule Utkarsha, Arka Anamika
+Sowing Season       : Kharif (June-July), Summer (Feb-March)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, regular irrigation in summer crop
+Common Diseases     : Yellow vein mosaic virus (major), Powdery mildew
+Common Pests        : Fruit borer, Jassids, Whitefly, Aphids
+Fertilizer (NPK)    : 80:40:40 kg/ha
+Good Companion Crops: Moong, Urad, Onion (legume/allium intercrop)
+Avoid Growing With  : Cotton nearby (same family Malvaceae, shares whitefly & jassid pest pressure)
+Reason              : Family-level pest overlap - whitefly transmits yellow vein mosaic in okra and leaf curl in cotton.
+
+---------------------------------------------------------
+CROP: CABBAGE
+---------------------------------------------------------
+Variety Types      : Golden Acre, Pride of India, Bajrang, hybrid: NS-183
+Sowing Season       : Rabi (Sept-Oct transplanting) - cool season crop
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-6.5
+Water Requirement   : Moderate-High, regular irrigation, avoid moisture stress
+Common Diseases     : Black rot, Damping off, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage butterfly larvae
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander, Tomato (border crop) - repels moth pests
+Avoid Growing With  : Cauliflower, Radish close together in dense planting (same family Brassicaceae - competes for same pests like diamondback moth & disease club root)
+Reason              : Same family crops draw same pest population, accelerating infestation and disease buildup.
+
+---------------------------------------------------------
+CROP: CAULIFLOWER
+---------------------------------------------------------
+Variety Types      : Pusa Snowball, Sabour Agrahayani, hybrid: Pusa Hybrid-2
+Sowing Season       : Rabi (Sept-Oct transplanting)
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-7.0
+Water Requirement   : Moderate-High, consistent moisture required for curd formation
+Common Diseases     : Black rot, Downy mildew, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage worm
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander
+Avoid Growing With  : Cabbage, Radish, Mustard nearby (same Brassica family - pest/disease overlap)
+Reason              : Same as cabbage - shared family pests and diseases intensify when grown adjacent.
+
+---------------------------------------------------------
+CROP: CUCUMBER
+---------------------------------------------------------
+Variety Types      : Poinsette, Himangi, Phule Shubhangi
+Sowing Season       : Summer (Feb-March), Kharif (June-July)
+Soil Type           : Well-drained sandy loam rich in organic matter, pH 6.0-7.0
+Water Requirement   : High, frequent light irrigation, sensitive to moisture stress
+Common Diseases     : Powdery mildew, Downy mildew, Mosaic virus
+Common Pests        : Fruit fly, Red pumpkin beetle, Aphids
+Fertilizer (NPK)    : 80:40:40 kg/ha
+Good Companion Crops: Maize (as trellis support), Beans
+Avoid Growing With  : Pumpkin, Bottle gourd close together (same Cucurbitaceae family - cross-pollination reduces fruit quality, shared pests)
+Reason              : Same family cucurbits attract identical pests (fruit fly, red pumpkin beetle) and can cross-pollinate affecting fruit traits.
+
+---------------------------------------------------------
+CROP: PUMPKIN
+---------------------------------------------------------
+Variety Types      : Pusa Vishwas, Ambali, local Vidarbha varieties
+Sowing Season       : Kharif (June-July), Summer (Feb-March with irrigation)
+Soil Type           : Well-drained loamy to sandy loam soil, rich organic matter
+Water Requirement   : Moderate, needs regular watering during fruit development
+Common Diseases     : Powdery mildew, Downy mildew, Fruit rot
+Common Pests        : Red pumpkin beetle, Fruit fly
+Fertilizer (NPK)    : 60:40:40 kg/ha
+Good Companion Crops: Maize, Jowar (as trailing crop using stalks as support)
+Avoid Growing With  : Cucumber, Bottle gourd, Bitter gourd (same family - pest and cross-pollination issues)
+Reason              : Same as cucumber - family-level pest/disease sharing and cross-pollination concerns.
+
+#########################################################
+CATEGORY: FRUITS
+#########################################################
+
+---------------------------------------------------------
+CROP: BANANA
+---------------------------------------------------------
+Variety Types      : Grand Naine, Shrimanti, Basrai, Red Banana
+Sowing Season       : Year-round planting possible, best - June or Oct-Nov
+Soil Type           : Deep, fertile, well-drained loamy soil, pH 6.5-7.5, high organic matter
+Water Requirement   : Very High, needs assured irrigation (drip preferred)
+Common Diseases     : Panama wilt, Sigatoka leaf spot, Bunchy top virus
+Common Pests        : Banana weevil, Aphids, Nematodes
+Fertilizer (NPK)    : 200:60:200 g/plant/year
+Good Companion Crops: Turmeric, Coriander, Marigold (shade-tolerant intercrops in initial growth stage)
+Avoid Growing With  : Other heavy-water perennial trees close together (root competition for limited irrigation water)
+Reason              : Banana's extremely high year-round water need conflicts directly with drought-tolerant regional cropping pattern.
+
+---------------------------------------------------------
+CROP: GUAVA
+---------------------------------------------------------
+Variety Types      : Sardar (L-49), Allahabad Safeda, Lalit
+Sowing Season       : Planting - June-July or Feb-March, perennial tree crop
+Soil Type           : Adaptable to wide soil range, prefers well-drained loamy soil, pH 6.5-7.5
+Water Requirement   : Moderate, drought tolerant once established
+Common Diseases     : Wilt, Anthracnose, Fruit rot
+Common Pests        : Fruit fly (major), Bark eating caterpillar, Mealybug
+Fertilizer (NPK)    : 600:250:250 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, vegetables (intercropped in early orchard years)
+Avoid Growing With  : Orange/Citrus close by (both attract fruit fly heavily, cross pest infestation)
+Reason              : Guava and citrus are both major fruit-fly hosts; close proximity multiplies infestation pressure on both.
+
+---------------------------------------------------------
+CROP: CUSTARD APPLE (SITAPHAL)
+---------------------------------------------------------
+Variety Types      : Balanagar, Arka Sahan, Phule Purandar (Amravati belt known for this)
+Sowing Season       : Planting - June-July (monsoon), perennial
+Soil Type           : Well-drained, even marginal/rocky soil tolerant, pH 6.0-7.5
+Water Requirement   : Low (drought hardy, suited to dryland Vidarbha climate)
+Common Diseases     : Fruit rot, Leaf spot, Diplodia rot
+Common Pests        : Mealybug (major), Fruit borer
+Fertilizer (NPK)    : 300:150:150 g/tree/year
+Good Companion Crops: Tur, Moong, Gram (low water pulses grown between young trees)
+Avoid Growing With  : High water-demand crops like sugarcane/banana in same field
+Reason              : Custard apple is adapted to dry marginal land; pairing with heavy-water crops leads to overwatering stress/root rot.
+
+---------------------------------------------------------
+CROP: LEMON
+---------------------------------------------------------
+Variety Types      : Kagzi Lime, Sai Sharbati, PKM-1
+Sowing Season       : Planting - June-July or Feb-March, perennial
+Soil Type           : Well-drained sandy loam to medium black soil, pH 6.0-7.5
+Water Requirement   : Moderate, sensitive to waterlogging (avoid heavy clay)
+Common Diseases     : Citrus canker, Gummosis, Root rot
+Common Pests        : Citrus psylla, Leaf miner, Fruit borer
+Fertilizer (NPK)    : 500:200:200 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, Coriander (early-stage intercrop)
+Avoid Growing With  : Orange/Guava close together (shares canker, psylla and fruit-fly issues)
+Reason              : Citrus-family and fruit-fly-attracting trees together intensify shared pest and disease cycles.
+
+---------------------------------------------------------
+CROP: MANGO
+---------------------------------------------------------
+Variety Types      : Kesar, Dashehari, Alphonso (limited scale), local Vidarbha types
+Sowing Season       : Planting - June-July (monsoon onset), perennial
+Soil Type           : Deep, well-drained loamy soil, pH 5.5-7.5
+Water Requirement   : Moderate, drought tolerant once mature, needs water at flowering/fruit set
+Common Diseases     : Powdery mildew, Anthracnose, Malformation
+Common Pests        : Mango hopper, Fruit fly, Mealybug
+Fertilizer (NPK)    : 1000:500:1000 g/tree/year (mature tree)
+Good Companion Crops: Legume cover crops (Moong, Urad) in initial orchard years
+Avoid Growing With  : Guava close by (shared fruit fly pest pressure)
+Reason              : Same as guava/citrus - fruit-fly cross infestation risk in mixed orchards.
+
+=========================================================
+GENERAL INTERCROPPING RULE OF THUMB
+=========================================================
+1. Cereal + Legume = GOOD (legume fixes nitrogen for cereal, different root depths, no direct competition)
+2. Same family crops together = AVOID (shared pests/diseases build up faster, nutrient competition)
+3. High water crop + Low water crop in same field = AVOID (conflicting irrigation schedules cause stress to one)
+4. Tall/long-duration crop + short-duration filler crop = GOOD (efficient land/light use, e.g., Tur + Moong, Sugarcane + Onion)
+5. Fruit-fly host trees close together (Guava, Citrus, Mango) = AVOID (multiplies fruit fly pressure)
+=========================================================
+
+=========================================================
+   CROP INFORMATION - MIDDLE MAHARASHTRA (MARATHWADA)
+   (Chh. Sambhajinagar, Jalna, Beed, Latur, Dharashiv,
+    Nanded, Parbhani, Hingoli belt)
+=========================================================
+
+#########################################################
+CATEGORY: CEREALS / MILLETS
+#########################################################
+
+---------------------------------------------------------
+CROP: WHEAT
+---------------------------------------------------------
+Variety Types      : NIAW-34, HD-2189, HD-2987, GW-322, Tryambak (NIAW-301), Lokwan
+Sowing Season       : Rabi (Oct-Nov, after monsoon withdrawal)
+Harvest Season      : Feb-March
+Soil Type           : Deep black cotton soil (regur), well drained, pH 6.5-7.5
+Water Requirement   : Moderate-High; 4-6 irrigations (crown root, tillering, flowering, grain filling stages)
+Common Diseases     : Rust (yellow/brown/black), Karnal bunt, Loose smut, Powdery mildew
+Common Pests        : Aphids, Termites, Armyworm
+Fertilizer (NPK)    : 120:60:40 kg/ha (N in split doses - basal + top dressing at tillering)
+Good Companion Crops: Gram (Chana), Mustard - different root depth, low competition, both rabi season
+Avoid Growing With  : Sugarcane, Banana (both heavy water users, hard to sustain in Marathwada's limited irrigation, waterlogging risk for wheat)
+Reason              : Wheat needs dry, cool conditions with controlled irrigation; standing/excess water crops nearby cause root rot and poor grain fill, and Marathwada's water scarcity makes water-hungry pairing risky.
+
+---------------------------------------------------------
+CROP: JOWAR (SORGHUM)
+---------------------------------------------------------
+Variety Types      : CSH-16, CSH-25, M-35-1, Phule Vasudha, Phule Anuradha (region's major staple crop, both kharif & rabi grown)
+Sowing Season       : Kharif (June-July) and Rabi (Sept-Oct - Marathwada is a strong Rabi jowar zone)
+Harvest Season      : Kharif - Oct; Rabi - Feb-March
+Soil Type           : Medium to deep black soil, well drained, high moisture retention (suits low rainfall zone)
+Water Requirement   : Low-Moderate (drought tolerant); grown mostly on residual soil moisture in rabi
+Common Diseases     : Grain mold, Charcoal rot, Downy mildew, Anthracnose
+Common Pests        : Shoot fly, Stem borer, Earhead midge
+Fertilizer (NPK)    : 80:40:40 kg/ha (hybrid); 60:30:30 kg/ha (local)
+Good Companion Crops: Tur (Pigeon pea), Moong, Urad - legumes fix nitrogen, jowar gives support structure
+Avoid Growing With  : Maize, Bajra (same Poaceae family, nutrient & pest competition)
+Reason              : Same-family cereals compete for nutrients and share pest/disease buildup in soil.
+
+---------------------------------------------------------
+CROP: BAJRA (PEARL MILLET)
+---------------------------------------------------------
+Variety Types      : Shraddha, Saburi, ICTP-8203, HHB-67
+Sowing Season       : Kharif (June-July), suited to drought-prone Beed, Dharashiv pockets
+Harvest Season      : Sept-Oct
+Soil Type           : Light sandy loam to medium soil, tolerates poor/marginal soil, well drained
+Water Requirement   : Low (most drought-hardy cereal); rainfed mostly
+Common Diseases     : Downy mildew (green ear disease), Ergot, Smut
+Common Pests        : Shoot fly, Stem borer, Blister beetle
+Fertilizer (NPK)    : 60:30:20 kg/ha
+Good Companion Crops: Moong, Cowpea, Groundnut - legumes improve soil nitrogen
+Avoid Growing With  : Jowar, Maize (same cereal family - competition + shared pest risk)
+Reason              : Grass-family crops compete heavily for nitrogen and sunlight if grown together.
+
+---------------------------------------------------------
+CROP: MAIZE
+---------------------------------------------------------
+Variety Types      : African Tall, DHM-117, Bio-9637 (hybrid), Ganga-5
+Sowing Season       : Kharif (June-July); also grown in Rabi/summer with irrigation
+Harvest Season      : Sept-Oct (kharif)
+Soil Type           : Well-drained loamy to black soil, pH 5.5-7.5
+Water Requirement   : Moderate; sensitive to both drought and waterlogging
+Common Diseases     : Turcicum leaf blight, Downy mildew, Stalk rot
+Common Pests        : Fall armyworm, Stem borer, Shoot fly
+Fertilizer (NPK)    : 120:60:40 kg/ha
+Good Companion Crops: Legumes - Urad, Moong, Soybean (classic maize-legume intercropping)
+Avoid Growing With  : Jowar, Bajra (same family - competition, shared armyworm/stem borer pest pressure)
+Reason              : Cereal-cereal intercropping increases pest carryover and nutrient stress; cereal-legume combos work far better.
+
+#########################################################
+CATEGORY: PULSES
+#########################################################
+
+---------------------------------------------------------
+CROP: TUR (PIGEON PEA)
+---------------------------------------------------------
+Variety Types      : BDN-711, BDN-716, ICPL-87119 (Asha), Vipula (Latur is a major tur trading hub, large scale cultivation)
+Sowing Season       : Kharif (June-July), long duration crop (5-7 months)
+Harvest Season      : Dec-Feb
+Soil Type           : Medium to deep black soil, well drained, deep-rooted crop
+Water Requirement   : Low-Moderate (rainfed mostly, drought tolerant once established - well suited to Marathwada's low rainfall)
+Common Diseases     : Fusarium wilt, Sterility mosaic disease
+Common Pests        : Pod borer (Helicoverpa), Pod fly
+Fertilizer (NPK)    : 25:50:30 kg/ha (low N since nitrogen fixer)
+Good Companion Crops: Soybean, Jowar, Bajra, Moong, Urad (Soybean+Tur is the region's most common intercrop combo)
+Avoid Growing With  : Gram (another deep-rooted long-duration legume in same season)
+Reason              : Root zone competition between two slow, similar-need legumes gives no complementary benefit.
+
+---------------------------------------------------------
+CROP: MOONG (GREEN GRAM)
+---------------------------------------------------------
+Variety Types      : BM-4, BPMR-145, Vaibhav, Kopergaon
+Sowing Season       : Kharif (June-July) & Summer (March-April, short duration ~60-65 days)
+Harvest Season      : Sept (kharif) / May-June (summer)
+Soil Type           : Well-drained sandy loam to medium black soil
+Water Requirement   : Low; sensitive to waterlogging
+Common Diseases     : Yellow mosaic virus, Powdery mildew, Cercospora leaf spot
+Common Pests        : Whitefly, Aphids, Pod borer
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Jowar, Bajra, Maize, Cotton (short duration filler crop between rows)
+Avoid Growing With  : Urad at same density in same plot
+Reason              : Both are similar short-duration legumes competing for the same niche - little complementary value.
+
+---------------------------------------------------------
+CROP: URAD (BLACK GRAM)
+---------------------------------------------------------
+Variety Types      : TAU-1, PDU-1, BDU-1, AKU-15
+Sowing Season       : Kharif (June-July)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained loamy soil, moderate fertility
+Water Requirement   : Low-Moderate
+Common Diseases     : Yellow mosaic virus, Leaf crinkle, Powdery mildew
+Common Pests        : Whitefly, Aphids, Thrips
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Cotton, Jowar, Maize (grown between rows as short-duration legume)
+Avoid Growing With  : Moong (same reason as above - overlapping niche)
+Reason              : Same crop duration & shared yellow mosaic virus risk increases disease spread in dense mix.
+
+---------------------------------------------------------
+CROP: GRAM (CHANA / CHICKPEA)
+---------------------------------------------------------
+Variety Types      : Vijay, Vishal, Digvijay, JAKI-9218
+Sowing Season       : Rabi (Oct-Nov)
+Harvest Season      : Feb-March
+Soil Type           : Medium-deep black soil, well drained, retains residual moisture
+Water Requirement   : Low (mostly grown on residual soil moisture, 1-2 irrigations if needed)
+Common Diseases     : Fusarium wilt, Ascochyta blight, Root rot
+Common Pests        : Pod borer (Helicoverpa armigera) - major pest
+Fertilizer (NPK)    : 25:50:20 kg/ha
+Good Companion Crops: Wheat, Jowar (rabi), Safflower
+Avoid Growing With  : Sugarcane, Banana residual-moisture fields
+Reason              : Gram is highly sensitive to excess soil moisture, causing root rot; needs dry rabi conditions.
+
+#########################################################
+CATEGORY: CASH CROPS
+#########################################################
+
+---------------------------------------------------------
+CROP: COTTON
+---------------------------------------------------------
+Variety Types      : Bt Cotton hybrids (RCH-2, Bunny Bt), Non-Bt: AKA-8401 (historically the dominant crop of Marathwada)
+Sowing Season       : Kharif (May end-June, before monsoon with pre-monsoon irrigation)
+Harvest Season      : Oct-Jan (multiple pickings)
+Soil Type           : Deep black cotton soil (regur), high water retention, pH 6.5-8.0
+Water Requirement   : Moderate-High; sensitive to drought and waterlogging at flowering
+Common Diseases     : Bacterial blight, Wilt, Leaf curl virus (via whitefly), Root rot
+Common Pests        : Bollworm (Pink, American, Spotted), Whitefly, Jassids
+Fertilizer (NPK)    : 100:50:50 kg/ha (split doses)
+Good Companion Crops: Moong, Urad, Soybean (intercrop before canopy closes)
+Avoid Growing With  : Okra/Bhindi nearby (same family Malvaceae - shared whitefly, jassid, bollworm pests)
+Reason              : Same-family crops act as pest bridges, increasing infestation on both.
+
+---------------------------------------------------------
+CROP: SOYBEAN
+---------------------------------------------------------
+Variety Types      : JS-335, JS-9560, MAUS-71 (rapidly growing in area across Marathwada, replacing cotton in many belts)
+Sowing Season       : Kharif (June-July, with monsoon onset)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained medium-black soil, pH 6.0-7.5
+Water Requirement   : Moderate; very sensitive to waterlogging especially at germination
+Common Diseases     : Yellow mosaic virus, Rhizoctonia root rot, Rust
+Common Pests        : Stem fly, Girdle beetle, Defoliators
+Fertilizer (NPK)    : 30:60:30 kg/ha (low N, nitrogen-fixing crop)
+Good Companion Crops: Tur (most common combo in Marathwada, e.g. 6:2 row ratio), Maize
+Avoid Growing With  : Cotton in same row system (differing growth duration causes shading)
+Reason              : Cotton grows taller/longer duration and shades soybean; better as separate strips or rotation.
+
+---------------------------------------------------------
+CROP: SUGARCANE
+---------------------------------------------------------
+Variety Types      : Co-86032, CoM-0265, Co-94012 (limited scale, mainly canal-irrigated pockets of Latur, Beed)
+Sowing Season       : Year-round possible; best - Jan-Feb (Suru) or Oct (Adsali)
+Harvest Season      : 10-12 months after planting
+Soil Type           : Deep, fertile, well-drained loamy to clay-loam soil, high water retention
+Water Requirement   : Very High (assured irrigation needed - risky in most of drought-prone Marathwada, viable only near canals/dams)
+Common Diseases     : Red rot, Smut, Wilt
+Common Pests        : Early shoot borer, Top borer, Pyrilla
+Fertilizer (NPK)    : 250:115:115 kg/ha
+Good Companion Crops: Onion, Coriander, Potato, Moong (short-duration intercrop in early growth stage)
+Avoid Growing With  : Any other tall, long-duration crop like Cotton or Tur
+Reason              : Sugarcane's long cycle and heavy water demand overwhelms crops with different water/light needs; in a water-scarce region it also competes directly for the limited irrigation available.
+
+---------------------------------------------------------
+CROP: TURMERIC
+---------------------------------------------------------
+Variety Types      : Selam, Rajapuri, Krishna (Hingoli belt known for turmeric)
+Sowing Season       : May-June (with pre-monsoon irrigation)
+Harvest Season      : Jan-March (8-9 month duration)
+Soil Type           : Well-drained fertile loamy soil rich in organic matter, pH 6.0-7.5
+Water Requirement   : Moderate-High, frequent irrigation, avoid waterlogging
+Common Diseases     : Rhizome rot, Leaf spot, Leaf blotch
+Common Pests        : Shoot borer, Rhizome scale
+Fertilizer (NPK)    : 60:50:120 kg/ha (high K for rhizome development)
+Good Companion Crops: Chilli, Onion, Coriander (grown along field borders)
+Avoid Growing With  : Ginger in same plot (same rhizome rot pathogens overlap heavily)
+Reason              : Both rhizome crops share soil-borne disease susceptibility, increasing infection risk when grown together.
+
+#########################################################
+CATEGORY: VEGETABLES
+#########################################################
+
+---------------------------------------------------------
+CROP: ONION
+---------------------------------------------------------
+Variety Types      : N-53, Bhima Super, Bhima Red, Agrifound Light Red
+Sowing Season       : Kharif (June), Late Kharif (Sept), Rabi (Nov-Dec, main season)
+Soil Type           : Well-drained loamy soil, pH 6.0-7.5, avoid heavy clay
+Water Requirement   : Moderate, light frequent irrigation, sensitive to waterlogging
+Common Diseases     : Purple blotch, Downy mildew, Basal rot
+Common Pests        : Thrips (major pest), Onion maggot
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Tomato, Brinjal, Cabbage, Sugarcane (border/early intercrop)
+Avoid Growing With  : Beans/legume vegetables close by
+Reason              : Onion root exudates can inhibit rhizobium bacteria needed for legume nitrogen fixation.
+
+---------------------------------------------------------
+CROP: TOMATO
+---------------------------------------------------------
+Variety Types      : Bhagyashree, Dhanashree, Abhinav, hybrid Rakshak
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov - most common), Summer (Jan-Feb)
+Soil Type           : Well-drained sandy loam to medium black soil, pH 6.0-7.0
+Water Requirement   : Moderate, regular light irrigation, avoid waterlogging
+Common Diseases     : Early/Late blight, Bacterial wilt, Leaf curl virus
+Common Pests        : Fruit borer, Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Garlic, Coriander, Marigold
+Avoid Growing With  : Brinjal, Chilli, Potato (same Solanaceae family)
+Reason              : Shared fungal/bacterial pathogens and pest profile increase disease spread when grown together.
+
+---------------------------------------------------------
+CROP: BRINJAL (EGGPLANT)
+---------------------------------------------------------
+Variety Types      : Krishna, Pragati, Manjari Gota, Phule Arjun (hybrid)
+Sowing Season       : Year-round (Kharif-June, Rabi-Oct, Summer-Feb)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, frequent light irrigation
+Common Diseases     : Bacterial wilt, Fruit rot, Little leaf disease
+Common Pests        : Fruit & shoot borer (major), Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander, Marigold
+Avoid Growing With  : Tomato, Chilli (same family Solanaceae)
+Reason              : Same-family crops build up shared soil pathogens and pest populations rapidly.
+
+---------------------------------------------------------
+CROP: CHILLI
+---------------------------------------------------------
+Variety Types      : Jwala, Byadgi, Phule Mukta, Agnirekha
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov)
+Soil Type           : Well-drained sandy loam to black soil, pH 6.0-7.0
+Water Requirement   : Moderate, sensitive to both drought and waterlogging
+Common Diseases     : Leaf curl virus, Anthracnose (fruit rot), Powdery mildew
+Common Pests        : Thrips, Mites, Fruit borer
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander, Turmeric border
+Avoid Growing With  : Tomato, Brinjal, Potato (Solanaceae family)
+Reason              : Family-level pest and disease overlap increases infection risk.
+
+---------------------------------------------------------
+CROP: OKRA (BHINDI)
+---------------------------------------------------------
+Variety Types      : Parbhani Kranti (developed locally in Parbhani), Phule Utkarsha, Arka Anamika
+Sowing Season       : Kharif (June-July), Summer (Feb-March)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, regular irrigation in summer crop
+Common Diseases     : Yellow vein mosaic virus (major), Powdery mildew
+Common Pests        : Fruit borer, Jassids, Whitefly, Aphids
+Fertilizer (NPK)    : 80:40:40 kg/ha
+Good Companion Crops: Moong, Urad, Onion
+Avoid Growing With  : Cotton nearby (same family Malvaceae)
+Reason              : Family-level pest overlap - whitefly transmits yellow vein mosaic in okra, leaf curl in cotton.
+
+---------------------------------------------------------
+CROP: CABBAGE
+---------------------------------------------------------
+Variety Types      : Golden Acre, Pride of India, hybrid NS-183
+Sowing Season       : Rabi (Sept-Oct transplanting) - cool season crop
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-6.5
+Water Requirement   : Moderate-High, regular irrigation, avoid moisture stress
+Common Diseases     : Black rot, Damping off, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage butterfly larvae
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander, Tomato (border crop)
+Avoid Growing With  : Cauliflower, Radish close together (same family Brassicaceae)
+Reason              : Same family crops draw same pest population, accelerating infestation and disease buildup.
+
+---------------------------------------------------------
+CROP: CAULIFLOWER
+---------------------------------------------------------
+Variety Types      : Pusa Snowball, Sabour Agrahayani, hybrid Pusa Hybrid-2
+Sowing Season       : Rabi (Sept-Oct transplanting)
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-7.0
+Water Requirement   : Moderate-High, consistent moisture required for curd formation
+Common Diseases     : Black rot, Downy mildew, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage worm
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander
+Avoid Growing With  : Cabbage, Radish, Mustard nearby (same Brassica family)
+Reason              : Shared family pests and diseases intensify when grown adjacent.
+
+---------------------------------------------------------
+CROP: CUCUMBER
+---------------------------------------------------------
+Variety Types      : Poinsette, Himangi, Phule Shubhangi
+Sowing Season       : Summer (Feb-March), Kharif (June-July)
+Soil Type           : Well-drained sandy loam rich in organic matter, pH 6.0-7.0
+Water Requirement   : High, frequent light irrigation, sensitive to moisture stress
+Common Diseases     : Powdery mildew, Downy mildew, Mosaic virus
+Common Pests        : Fruit fly, Red pumpkin beetle, Aphids
+Fertilizer (NPK)    : 80:40:40 kg/ha
+Good Companion Crops: Maize (trellis support), Beans
+Avoid Growing With  : Pumpkin, Bottle gourd close together (same Cucurbitaceae family)
+Reason              : Same family cucurbits attract identical pests and can cross-pollinate affecting fruit quality.
+
+#########################################################
+CATEGORY: FRUITS
+#########################################################
+
+---------------------------------------------------------
+CROP: MOSAMBI (SWEET LIME)
+---------------------------------------------------------
+Variety Types      : Kagzi, Mosambi local, Pramalini (Jalna is the signature belt for this crop)
+Sowing Season       : Planting - June-July or Feb-March, perennial tree crop
+Soil Type           : Well-drained medium black to sandy loam, pH 6.5-7.5, avoid heavy clay (root rot risk)
+Water Requirement   : Moderate, drip irrigation preferred, sensitive to waterlogging
+Common Diseases     : Citrus canker, Gummosis, Root rot (Phytophthora), Greening disease
+Common Pests        : Citrus psylla, Leaf miner, Fruit sucking moth, Mites
+Fertilizer (NPK)    : 600:200:200 g/tree/year (mature tree, split doses)
+Good Companion Crops: Moong, Urad, Gram (intercrop in initial 3-4 years before canopy spreads)
+Avoid Growing With  : Guava nearby (both attract fruit fly, root competition if too close)
+Reason              : Citrus and guava together increase shared fruit-fly infestation pressure.
+
+---------------------------------------------------------
+CROP: CUSTARD APPLE (SITAPHAL)
+---------------------------------------------------------
+Variety Types      : Balanagar, Arka Sahan, Phule Purandar
+Sowing Season       : Planting - June-July (monsoon), perennial
+Soil Type           : Well-drained, even marginal/rocky soil tolerant, pH 6.0-7.5
+Water Requirement   : Low (drought hardy, well suited to Marathwada's dry climate)
+Common Diseases     : Fruit rot, Leaf spot, Diplodia rot
+Common Pests        : Mealybug (major), Fruit borer
+Fertilizer (NPK)    : 300:150:150 g/tree/year
+Good Companion Crops: Tur, Moong, Gram (low water pulses between young trees)
+Avoid Growing With  : High water-demand crops like Sugarcane/Banana in same field
+Reason              : Custard apple is adapted to dry marginal land; pairing with heavy-water crops leads to overwatering stress/root rot.
+
+---------------------------------------------------------
+CROP: POMEGRANATE
+---------------------------------------------------------
+Variety Types      : Bhagwa, Ganesh, Arakta
+Sowing Season       : Planting - June-July or Jan-Feb, perennial tree crop
+Soil Type           : Well-drained, tolerates poor/marginal soil, ideal for dry semi-arid Marathwada belt, pH 6.5-7.5
+Water Requirement   : Low-Moderate (drought tolerant once established, drip irrigation improves quality)
+Common Diseases     : Bacterial blight, Wilt, Fruit rot
+Common Pests        : Fruit borer, Thrips, Fruit fly
+Fertilizer (NPK)    : 625:250:250 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, Gram (low water pulses between young trees)
+Avoid Growing With  : High water-demand crops like Sugarcane/Banana in same field
+Reason              : Pomegranate is adapted to dry marginal land; heavy-water crops nearby lead to overwatering stress/root rot.
+
+---------------------------------------------------------
+CROP: GUAVA
+---------------------------------------------------------
+Variety Types      : Sardar (L-49), Allahabad Safeda, Lalit
+Sowing Season       : Planting - June-July or Feb-March, perennial tree crop
+Soil Type           : Adaptable to wide soil range, prefers well-drained loamy soil, pH 6.5-7.5
+Water Requirement   : Moderate, drought tolerant once established
+Common Diseases     : Wilt, Anthracnose, Fruit rot
+Common Pests        : Fruit fly (major), Bark eating caterpillar, Mealybug
+Fertilizer (NPK)    : 600:250:250 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, vegetables (intercropped in early orchard years)
+Avoid Growing With  : Mosambi/Mango close by (both attract fruit fly heavily)
+Reason              : Guava and other fruit-fly host trees multiply infestation pressure when planted close together.
+
+---------------------------------------------------------
+CROP: BANANA
+---------------------------------------------------------
+Variety Types      : Grand Naine, Shrimanti, Basrai (limited, only in irrigated pockets of Marathwada)
+Sowing Season       : Year-round planting possible, best - June or Oct-Nov
+Soil Type           : Deep, fertile, well-drained loamy soil, pH 6.5-7.5, high organic matter
+Water Requirement   : Very High, needs assured irrigation (drip preferred - risky outside canal/well command area)
+Common Diseases     : Panama wilt, Sigatoka leaf spot, Bunchy top virus
+Common Pests        : Banana weevil, Aphids, Nematodes
+Fertilizer (NPK)    : 200:60:200 g/plant/year
+Good Companion Crops: Turmeric, Coriander, Marigold (shade-tolerant intercrops)
+Avoid Growing With  : Wheat, Gram, Custard apple, Pomegranate close by
+Reason              : Banana's extremely high year-round water need conflicts directly with dryland/drought-tolerant crops around it, and strains limited local irrigation.
+
+---------------------------------------------------------
+CROP: MANGO
+---------------------------------------------------------
+Variety Types      : Kesar, Dashehari
+Sowing Season       : Planting - June-July (monsoon onset), perennial
+Soil Type           : Deep, well-drained loamy soil, pH 5.5-7.5
+Water Requirement   : Moderate, drought tolerant once mature, needs water at flowering/fruit set
+Common Diseases     : Powdery mildew, Anthracnose, Malformation
+Common Pests        : Mango hopper, Fruit fly, Mealybug
+Fertilizer (NPK)    : 1000:500:1000 g/tree/year (mature tree)
+Good Companion Crops: Legume cover crops (Moong, Urad) in initial orchard years
+Avoid Growing With  : Guava/Mosambi close by (shared fruit fly pest pressure)
+Reason              : Fruit-fly cross infestation risk increases in mixed orchards of host trees.
+
+=========================================================
+GENERAL INTERCROPPING RULE OF THUMB
+=========================================================
+1. Cereal + Legume = GOOD (legume fixes nitrogen for cereal, different root depths, no direct competition)
+2. Same family crops together = AVOID (shared pests/diseases build up faster, nutrient competition)
+3. High water crop + Low water crop in same field = AVOID (conflicting irrigation schedules stress one crop, and Marathwada's low rainfall makes this riskier than other regions)
+4. Tall/long-duration crop + short-duration filler crop = GOOD (efficient land/light use, e.g., Soybean + Tur, Cotton + Moong)
+5. Fruit-fly host trees close together (Guava, Mango, Mosambi) = AVOID (multiplies fruit fly pressure)
+6. Rhizome crops (Turmeric + Ginger) together = AVOID (shared rhizome rot pathogens)
+=========================================================
+
+=========================================================
+   CROP INFORMATION - NORTH MAHARASHTRA
+   (Nashik, Dhule, Jalgaon, Nandurbar, Ahmednagar belt)
+=========================================================
+
+#########################################################
+CATEGORY: CEREALS / MILLETS
+#########################################################
+
+---------------------------------------------------------
+CROP: WHEAT
+---------------------------------------------------------
+Variety Types      : NIAW-34, HD-2189, HD-2987, GW-322, Tryambak (NIAW-301), Lokwan
+Sowing Season       : Rabi (Oct-Nov, after monsoon withdrawal)
+Harvest Season      : Feb-March
+Soil Type           : Medium-deep black soil, well drained, pH 6.5-7.5
+Water Requirement   : Moderate-High; 4-6 irrigations (crown root, tillering, flowering, grain filling stages)
+Common Diseases     : Rust (yellow/brown/black), Karnal bunt, Loose smut, Powdery mildew
+Common Pests        : Aphids, Termites, Armyworm
+Fertilizer (NPK)    : 120:60:40 kg/ha (N in split doses - basal + top dressing at tillering)
+Good Companion Crops: Gram (Chana), Mustard - different root depth, low competition, both rabi season
+Avoid Growing With  : Sugarcane, Banana (both heavy water users, waterlogging risk for wheat)
+Reason              : Wheat needs dry, cool conditions with controlled irrigation; standing/excess water crops nearby cause root rot and poor grain fill.
+
+---------------------------------------------------------
+CROP: JOWAR (SORGHUM)
+---------------------------------------------------------
+Variety Types      : CSH-16, CSH-25, M-35-1, Phule Vasudha, Phule Anuradha
+Sowing Season       : Kharif (June-July) and Rabi (Sept-Oct)
+Harvest Season      : Kharif - Oct; Rabi - Feb-March
+Soil Type           : Medium to deep black soil, well drained
+Water Requirement   : Low-Moderate (drought tolerant); 2-3 irrigations if rabi
+Common Diseases     : Grain mold, Charcoal rot, Downy mildew, Anthracnose
+Common Pests        : Shoot fly, Stem borer, Earhead midge
+Fertilizer (NPK)    : 80:40:40 kg/ha (hybrid); 60:30:30 kg/ha (local)
+Good Companion Crops: Tur (Pigeon pea), Moong, Urad - legumes fix nitrogen, jowar gives support structure
+Avoid Growing With  : Maize, Bajra (same Poaceae family, nutrient & pest competition)
+Reason              : Same-family cereals compete for nutrients and share pest/disease buildup in soil.
+
+---------------------------------------------------------
+CROP: BAJRA (PEARL MILLET)
+---------------------------------------------------------
+Variety Types      : Shraddha, Saburi, ICTP-8203, HHB-67
+Sowing Season       : Kharif (June-July), suited to low rainfall zones like Dhule, Nandurbar
+Harvest Season      : Sept-Oct
+Soil Type           : Light sandy loam to medium soil, tolerates poor/marginal soil, well drained
+Water Requirement   : Low (most drought-hardy cereal); rainfed mostly
+Common Diseases     : Downy mildew (green ear disease), Ergot, Smut
+Common Pests        : Shoot fly, Stem borer, Blister beetle
+Fertilizer (NPK)    : 60:30:20 kg/ha
+Good Companion Crops: Moong, Cowpea, Groundnut - legumes improve soil nitrogen
+Avoid Growing With  : Jowar, Maize (same cereal family - competition + shared pest risk)
+Reason              : Grass-family crops compete heavily for nitrogen and sunlight if grown together.
+
+---------------------------------------------------------
+CROP: MAIZE
+---------------------------------------------------------
+Variety Types      : African Tall, DHM-117, Bio-9637 (hybrid), Ganga-5
+Sowing Season       : Kharif (June-July); also grown in Rabi/summer with irrigation
+Harvest Season      : Sept-Oct (kharif)
+Soil Type           : Well-drained loamy to black soil, pH 5.5-7.5
+Water Requirement   : Moderate; sensitive to both drought and waterlogging
+Common Diseases     : Turcicum leaf blight, Downy mildew, Stalk rot
+Common Pests        : Fall armyworm, Stem borer, Shoot fly
+Fertilizer (NPK)    : 120:60:40 kg/ha
+Good Companion Crops: Legumes - Urad, Moong, Soybean (classic maize-legume intercropping)
+Avoid Growing With  : Jowar, Bajra (same family - competition, shared armyworm/stem borer pest pressure)
+Reason              : Cereal-cereal intercropping increases pest carryover and nutrient stress; cereal-legume combos work far better.
+
+---------------------------------------------------------
+CROP: RAGI (FINGER MILLET)
+---------------------------------------------------------
+Variety Types      : Dapoli-1, Phule Nachani, Indaf-5, Indaf-9 (suited to hilly Satpura/Sahyadri pockets)
+Sowing Season       : Kharif (June-July), grown in hilly/high rainfall pockets of Nashik, Nandurbar Ghats
+Harvest Season      : Oct-Nov
+Soil Type           : Red-brown hilly soil to medium black soil, well drained, tolerates poor fertility
+Water Requirement   : Low-Moderate, rainfed, drought tolerant once established
+Common Diseases     : Blast disease, Leaf spot, Smut
+Common Pests        : Stem borer, Aphids, Earhead worm
+Fertilizer (NPK)    : 50:40:25 kg/ha
+Good Companion Crops: Tur, Moong, Niger (Ghats belt mixed cropping)
+Avoid Growing With  : Other tall cereals like Maize (light competition on sloped/hilly land)
+Reason              : Ragi is short and shade-sensitive; taller cereals block sunlight on hilly terraced fields.
+
+#########################################################
+CATEGORY: PULSES
+#########################################################
+
+---------------------------------------------------------
+CROP: TUR (PIGEON PEA)
+---------------------------------------------------------
+Variety Types      : BDN-711, BDN-716, ICPL-87119 (Asha), Vipula
+Sowing Season       : Kharif (June-July), long duration crop (5-7 months)
+Harvest Season      : Dec-Feb
+Soil Type           : Medium to deep black soil, well drained, deep-rooted crop
+Water Requirement   : Low-Moderate (rainfed mostly, drought tolerant once established)
+Common Diseases     : Fusarium wilt, Sterility mosaic disease
+Common Pests        : Pod borer (Helicoverpa), Pod fly
+Fertilizer (NPK)    : 25:50:30 kg/ha (low N since nitrogen fixer)
+Good Companion Crops: Soybean, Jowar, Bajra, Moong, Urad
+Avoid Growing With  : Gram (another deep-rooted long-duration legume in same season)
+Reason              : Root zone competition between two slow, similar-need legumes gives no complementary benefit.
+
+---------------------------------------------------------
+CROP: MOONG (GREEN GRAM)
+---------------------------------------------------------
+Variety Types      : BM-4, BPMR-145, Vaibhav, Kopergaon
+Sowing Season       : Kharif (June-July) & Summer (March-April, short duration ~60-65 days)
+Harvest Season      : Sept (kharif) / May-June (summer)
+Soil Type           : Well-drained sandy loam to medium black soil
+Water Requirement   : Low; sensitive to waterlogging
+Common Diseases     : Yellow mosaic virus, Powdery mildew, Cercospora leaf spot
+Common Pests        : Whitefly, Aphids, Pod borer
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Jowar, Bajra, Maize, Cotton (short duration filler crop between rows)
+Avoid Growing With  : Urad at same density in same plot
+Reason              : Both are similar short-duration legumes competing for the same niche - little complementary value.
+
+---------------------------------------------------------
+CROP: URAD (BLACK GRAM)
+---------------------------------------------------------
+Variety Types      : TAU-1, PDU-1, BDU-1, AKU-15
+Sowing Season       : Kharif (June-July)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained loamy soil, moderate fertility
+Water Requirement   : Low-Moderate
+Common Diseases     : Yellow mosaic virus, Leaf crinkle, Powdery mildew
+Common Pests        : Whitefly, Aphids, Thrips
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Cotton, Jowar, Maize (grown between rows as short-duration legume)
+Avoid Growing With  : Moong (same reason as above - overlapping niche)
+Reason              : Same crop duration & shared yellow mosaic virus risk increases disease spread in dense mix.
+
+---------------------------------------------------------
+CROP: GRAM (CHANA / CHICKPEA)
+---------------------------------------------------------
+Variety Types      : Vijay, Vishal, Digvijay, JAKI-9218
+Sowing Season       : Rabi (Oct-Nov)
+Harvest Season      : Feb-March
+Soil Type           : Medium-deep black soil, well drained, retains residual moisture
+Water Requirement   : Low (mostly grown on residual soil moisture, 1-2 irrigations if needed)
+Common Diseases     : Fusarium wilt, Ascochyta blight, Root rot
+Common Pests        : Pod borer (Helicoverpa armigera) - major pest
+Fertilizer (NPK)    : 25:50:20 kg/ha
+Good Companion Crops: Wheat, Mustard, Safflower
+Avoid Growing With  : Sugarcane, Banana residual-moisture fields
+Reason              : Gram is highly sensitive to excess soil moisture, causing root rot; needs dry rabi conditions.
+
+#########################################################
+CATEGORY: CASH CROPS
+#########################################################
+
+---------------------------------------------------------
+CROP: COTTON
+---------------------------------------------------------
+Variety Types      : Bt Cotton hybrids (RCH-2, Bunny Bt), Non-Bt: AKA-8401 (Jalgaon major cotton belt)
+Sowing Season       : Kharif (May end-June, before monsoon with pre-monsoon irrigation)
+Harvest Season      : Oct-Jan (multiple pickings)
+Soil Type           : Deep black cotton soil (regur), high water retention, pH 6.5-8.0
+Water Requirement   : Moderate-High; sensitive to drought and waterlogging at flowering
+Common Diseases     : Bacterial blight, Wilt, Leaf curl virus (via whitefly), Root rot
+Common Pests        : Bollworm (Pink, American, Spotted), Whitefly, Jassids
+Fertilizer (NPK)    : 100:50:50 kg/ha (split doses)
+Good Companion Crops: Moong, Urad, Soybean (intercrop before canopy closes)
+Avoid Growing With  : Okra/Bhindi nearby (same family Malvaceae - shared whitefly, jassid, bollworm pests)
+Reason              : Same-family crops act as pest bridges, increasing infestation on both.
+
+---------------------------------------------------------
+CROP: BANANA
+---------------------------------------------------------
+Variety Types      : Grand Naine, Shrimanti, Basrai, Red Banana (Jalgaon - largest banana producing district in state)
+Sowing Season       : Year-round planting possible, best - June or Oct-Nov
+Soil Type           : Deep, fertile, well-drained loamy soil, pH 6.5-7.5, high organic matter
+Water Requirement   : Very High, needs assured irrigation (drip preferred, Jalgaon uses Tapi river/canal system)
+Common Diseases     : Panama wilt, Sigatoka leaf spot, Bunchy top virus
+Common Pests        : Banana weevil, Aphids, Nematodes
+Fertilizer (NPK)    : 200:60:200 g/plant/year
+Good Companion Crops: Turmeric, Coriander, Marigold (shade-tolerant intercrops)
+Avoid Growing With  : Wheat, Gram, other dryland rabi crops close by
+Reason              : Banana's extremely high year-round water need conflicts directly with dry-soil-loving rabi crops.
+
+---------------------------------------------------------
+CROP: SUGARCANE
+---------------------------------------------------------
+Variety Types      : Co-86032, CoM-0265, Co-94012 (Nashik, Ahmednagar belt)
+Sowing Season       : Year-round possible; best - Jan-Feb (Suru) or Oct (Adsali)
+Harvest Season      : 10-12 months after planting
+Soil Type           : Deep, fertile, well-drained loamy to clay-loam soil, high water retention
+Water Requirement   : Very High (assured irrigation needed - canal/well fed)
+Common Diseases     : Red rot, Smut, Wilt
+Common Pests        : Early shoot borer, Top borer, Pyrilla
+Fertilizer (NPK)    : 250:115:115 kg/ha
+Good Companion Crops: Onion, Coriander, Potato, Moong (short-duration intercrop in early growth stage)
+Avoid Growing With  : Any other tall, long-duration crop like Cotton or Tur
+Reason              : Sugarcane's long cycle and heavy water demand overwhelms crops with different water/light needs.
+
+---------------------------------------------------------
+CROP: SOYBEAN
+---------------------------------------------------------
+Variety Types      : JS-335, JS-9560, MAUS-71
+Sowing Season       : Kharif (June-July, with monsoon onset)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained medium-black soil, pH 6.0-7.5
+Water Requirement   : Moderate; very sensitive to waterlogging especially at germination
+Common Diseases     : Yellow mosaic virus, Rhizoctonia root rot, Rust
+Common Pests        : Stem fly, Girdle beetle, Defoliators
+Fertilizer (NPK)    : 30:60:30 kg/ha (low N, nitrogen-fixing crop)
+Good Companion Crops: Tur (common combo, e.g. 6:2 row ratio), Maize
+Avoid Growing With  : Cotton in same row system (differing growth duration causes shading)
+Reason              : Cotton grows taller/longer duration and shades soybean; better as separate strips or rotation.
+
+---------------------------------------------------------
+CROP: GROUNDNUT
+---------------------------------------------------------
+Variety Types      : TAG-24, JL-24, Phule Bharat, ICGV-91114
+Sowing Season       : Kharif (June-July), Summer (Jan-Feb with irrigation)
+Soil Type           : Well-drained sandy loam soil, light textured, pH 6.0-7.0
+Water Requirement   : Moderate; critical at flowering/pegging stage
+Common Diseases     : Tikka leaf spot, Collar rot, Rust
+Common Pests        : Leaf miner, White grub, Aphids
+Fertilizer (NPK)    : 25:50:75 kg/ha (high K for pod development, gypsum recommended)
+Good Companion Crops: Tur, Bajra, Castor (border crop)
+Avoid Growing With  : Heavy clay-soil-loving crops in rotation without soil correction
+Reason              : Groundnut pod formation is hampered in compact/clayey soil; needs loose well-aerated soil.
+
+---------------------------------------------------------
+CROP: ONION
+---------------------------------------------------------
+Variety Types      : N-53, Bhima Super, Bhima Red, Agrifound Light Red (Nashik - largest onion producer in India)
+Sowing Season       : Kharif (June), Late Kharif (Sept), Rabi (Nov-Dec, main season)
+Soil Type           : Well-drained loamy soil, pH 6.0-7.5, avoid heavy clay
+Water Requirement   : Moderate, light frequent irrigation, sensitive to waterlogging
+Common Diseases     : Purple blotch, Downy mildew, Basal rot
+Common Pests        : Thrips (major pest), Onion maggot
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Tomato, Brinjal, Cabbage, Grapes (border intercrop)
+Avoid Growing With  : Beans/legume vegetables close by
+Reason              : Onion root exudates can inhibit rhizobium bacteria needed for legume nitrogen fixation.
+
+---------------------------------------------------------
+CROP: GRAPES
+---------------------------------------------------------
+Variety Types      : Thompson Seedless, Sonaka, Sharad Seedless (Nashik - "Wine Capital of India")
+Sowing Season       : Planting - June-July, pruning twice a year (Oct & April) for fruiting cycles
+Soil Type           : Well-drained deep loamy to medium black soil, pH 6.5-7.5, avoid waterlogged soil
+Water Requirement   : Moderate, drip irrigation preferred, precise water control needed for fruit/wine quality
+Common Diseases     : Downy mildew, Powdery mildew, Anthracnose
+Common Pests        : Thrips, Mealybug, Flea beetle
+Fertilizer (NPK)    : 400-800 g N+P+K per vine/year (varies by age, drip-fertigation common)
+Good Companion Crops: Marigold (border, pest repellent), short duration vegetables in initial establishment years
+Avoid Growing With  : Deep-rooted competing perennials like Sugarcane or Banana nearby
+Reason              : Grape vines have extensive lateral roots; competing perennial crops nearby reduce nutrient/water availability.
+
+#########################################################
+CATEGORY: VEGETABLES
+#########################################################
+
+---------------------------------------------------------
+CROP: ONION
+---------------------------------------------------------
+(See Cash Crops section above - Onion listed there as primary commercial crop of Nashik belt)
+
+---------------------------------------------------------
+CROP: TOMATO
+---------------------------------------------------------
+Variety Types      : Bhagyashree, Dhanashree, Abhinav, hybrid Rakshak
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov - most common), Summer (Jan-Feb)
+Soil Type           : Well-drained sandy loam to medium black soil, pH 6.0-7.0
+Water Requirement   : Moderate, regular light irrigation, avoid waterlogging
+Common Diseases     : Early/Late blight, Bacterial wilt, Leaf curl virus
+Common Pests        : Fruit borer, Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Garlic, Coriander, Marigold
+Avoid Growing With  : Brinjal, Chilli, Potato (same Solanaceae family)
+Reason              : Shared fungal/bacterial pathogens and pest profile increase disease spread when grown together.
+
+---------------------------------------------------------
+CROP: BRINJAL (EGGPLANT)
+---------------------------------------------------------
+Variety Types      : Krishna, Pragati, Manjari Gota, Phule Arjun (hybrid)
+Sowing Season       : Year-round (Kharif-June, Rabi-Oct, Summer-Feb)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, frequent light irrigation
+Common Diseases     : Bacterial wilt, Fruit rot, Little leaf disease
+Common Pests        : Fruit & shoot borer (major), Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander, Marigold
+Avoid Growing With  : Tomato, Chilli (same family Solanaceae)
+Reason              : Same-family crops build up shared soil pathogens and pest populations rapidly.
+
+---------------------------------------------------------
+CROP: CHILLI
+---------------------------------------------------------
+Variety Types      : Jwala, Byadgi, Phule Mukta, Agnirekha
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov)
+Soil Type           : Well-drained sandy loam to black soil, pH 6.0-7.0
+Water Requirement   : Moderate, sensitive to both drought and waterlogging
+Common Diseases     : Leaf curl virus, Anthracnose (fruit rot), Powdery mildew
+Common Pests        : Thrips, Mites, Fruit borer
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander
+Avoid Growing With  : Tomato, Brinjal, Potato (Solanaceae family)
+Reason              : Family-level pest and disease overlap increases infection risk.
+
+---------------------------------------------------------
+CROP: CABBAGE
+---------------------------------------------------------
+Variety Types      : Golden Acre, Pride of India, hybrid NS-183
+Sowing Season       : Rabi (Sept-Oct transplanting) - cool season crop
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-6.5
+Water Requirement   : Moderate-High, regular irrigation, avoid moisture stress
+Common Diseases     : Black rot, Damping off, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage butterfly larvae
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander, Tomato (border crop)
+Avoid Growing With  : Cauliflower, Radish close together (same family Brassicaceae)
+Reason              : Same family crops draw same pest population, accelerating infestation and disease buildup.
+
+---------------------------------------------------------
+CROP: CAULIFLOWER
+---------------------------------------------------------
+Variety Types      : Pusa Snowball, Sabour Agrahayani, hybrid Pusa Hybrid-2
+Sowing Season       : Rabi (Sept-Oct transplanting)
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-7.0
+Water Requirement   : Moderate-High, consistent moisture required for curd formation
+Common Diseases     : Black rot, Downy mildew, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage worm
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander
+Avoid Growing With  : Cabbage, Radish, Mustard nearby (same Brassica family)
+Reason              : Shared family pests and diseases intensify when grown adjacent.
+
+---------------------------------------------------------
+CROP: OKRA (BHINDI)
+---------------------------------------------------------
+Variety Types      : Parbhani Kranti, Phule Utkarsha, Arka Anamika
+Sowing Season       : Kharif (June-July), Summer (Feb-March)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, regular irrigation in summer crop
+Common Diseases     : Yellow vein mosaic virus (major), Powdery mildew
+Common Pests        : Fruit borer, Jassids, Whitefly, Aphids
+Fertilizer (NPK)    : 80:40:40 kg/ha
+Good Companion Crops: Moong, Urad, Onion
+Avoid Growing With  : Cotton nearby (same family Malvaceae)
+Reason              : Family-level pest overlap - whitefly transmits yellow vein mosaic in okra, leaf curl in cotton.
+
+---------------------------------------------------------
+CROP: PEAS
+---------------------------------------------------------
+Variety Types      : Arkel, Bonneville, Azad P-1, Punjab-89
+Sowing Season       : Rabi (Oct-Nov) - cool season crop
+Soil Type           : Well-drained loamy soil, pH 6.0-7.5, avoid waterlogging
+Water Requirement   : Moderate, light irrigation at flowering/pod filling
+Common Diseases     : Powdery mildew, Rust, Root rot
+Common Pests        : Pod borer, Aphids, Leaf miner
+Fertilizer (NPK)    : 20:60:40 kg/ha (low N, nitrogen-fixing legume)
+Good Companion Crops: Cabbage, Cauliflower, Carrot (rabi vegetable mix)
+Avoid Growing With  : Onion, Garlic nearby (allium root exudates suppress legume nodulation)
+Reason              : Alliums inhibit rhizobium bacteria essential for pea nitrogen fixation.
+
+---------------------------------------------------------
+CROP: GARLIC
+---------------------------------------------------------
+Variety Types      : Agrifound White, Godavari, Yamuna Safed
+Sowing Season       : Rabi (Oct-Nov)
+Harvest Season      : Feb-March
+Soil Type           : Well-drained loamy soil, pH 6.0-7.0, avoid heavy clay
+Water Requirement   : Moderate, light frequent irrigation, sensitive to waterlogging
+Common Diseases     : Purple blotch, White rot, Downy mildew
+Common Pests        : Thrips, Mites
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Tomato, Brinjal, Cabbage (repels many pests as companion)
+Avoid Growing With  : Peas/Beans nearby
+Reason              : Allium root exudates suppress rhizobium activity needed for legume nitrogen fixation.
+
+#########################################################
+CATEGORY: FRUITS
+#########################################################
+
+---------------------------------------------------------
+CROP: GRAPES
+---------------------------------------------------------
+(See Cash Crops section above - Grapes listed there as Nashik's primary commercial fruit crop)
+
+---------------------------------------------------------
+CROP: BANANA
+---------------------------------------------------------
+(See Cash Crops section above - Banana listed there as Jalgaon's signature crop)
+
+---------------------------------------------------------
+CROP: POMEGRANATE
+---------------------------------------------------------
+Variety Types      : Bhagwa, Ganesh, Arakta
+Sowing Season       : Planting - June-July or Jan-Feb, perennial tree crop
+Soil Type           : Well-drained, tolerates poor/marginal soil, ideal for dry semi-arid belt, pH 6.5-7.5
+Water Requirement   : Low-Moderate (drought tolerant once established, drip irrigation improves quality)
+Common Diseases     : Bacterial blight, Wilt, Fruit rot
+Common Pests        : Fruit borer, Thrips, Fruit fly
+Fertilizer (NPK)    : 625:250:250 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, Gram (low water pulses between young trees)
+Avoid Growing With  : High water-demand crops like Sugarcane/Banana in same field
+Reason              : Pomegranate is adapted to dry marginal land; heavy-water crops nearby lead to overwatering stress/root rot.
+
+---------------------------------------------------------
+CROP: CUSTARD APPLE (SITAPHAL)
+---------------------------------------------------------
+Variety Types      : Balanagar, Arka Sahan, Phule Purandar
+Sowing Season       : Planting - June-July (monsoon), perennial
+Soil Type           : Well-drained, even marginal/rocky soil tolerant, pH 6.0-7.5
+Water Requirement   : Low (drought hardy, suited to dryland belt)
+Common Diseases     : Fruit rot, Leaf spot, Diplodia rot
+Common Pests        : Mealybug (major), Fruit borer
+Fertilizer (NPK)    : 300:150:150 g/tree/year
+Good Companion Crops: Tur, Moong, Gram (low water pulses between young trees)
+Avoid Growing With  : High water-demand crops like Sugarcane/Banana in same field
+Reason              : Adapted to dry marginal land; overwatering from neighboring heavy-water crops causes root rot.
+
+---------------------------------------------------------
+CROP: GUAVA
+---------------------------------------------------------
+Variety Types      : Sardar (L-49), Allahabad Safeda, Lalit
+Sowing Season       : Planting - June-July or Feb-March, perennial tree crop
+Soil Type           : Adaptable to wide soil range, prefers well-drained loamy soil, pH 6.5-7.5
+Water Requirement   : Moderate, drought tolerant once established
+Common Diseases     : Wilt, Anthracnose, Fruit rot
+Common Pests        : Fruit fly (major), Bark eating caterpillar, Mealybug
+Fertilizer (NPK)    : 600:250:250 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, vegetables (intercropped in early orchard years)
+Avoid Growing With  : Mango/Citrus close by (both attract fruit fly heavily)
+Reason              : Guava and other fruit-fly host trees multiply infestation pressure when planted close together.
+
+---------------------------------------------------------
+CROP: MANGO
+---------------------------------------------------------
+Variety Types      : Kesar, Dashehari, Alphonso (limited scale)
+Sowing Season       : Planting - June-July (monsoon onset), perennial
+Soil Type           : Deep, well-drained loamy soil, pH 5.5-7.5
+Water Requirement   : Moderate, drought tolerant once mature, needs water at flowering/fruit set
+Common Diseases     : Powdery mildew, Anthracnose, Malformation
+Common Pests        : Mango hopper, Fruit fly, Mealybug
+Fertilizer (NPK)    : 1000:500:1000 g/tree/year (mature tree)
+Good Companion Crops: Legume cover crops (Moong, Urad) in initial orchard years
+Avoid Growing With  : Guava close by (shared fruit fly pest pressure)
+Reason              : Fruit-fly cross infestation risk increases in mixed orchards of host trees.
+
+=========================================================
+GENERAL INTERCROPPING RULE OF THUMB
+=========================================================
+1. Cereal + Legume = GOOD (legume fixes nitrogen for cereal, different root depths, no direct competition)
+2. Same family crops together = AVOID (shared pests/diseases build up faster, nutrient competition)
+3. High water crop + Low water crop in same field = AVOID (conflicting irrigation schedules stress one crop)
+4. Tall/long-duration crop + short-duration filler crop = GOOD (efficient land/light use, e.g., Sugarcane + Onion, Tur + Moong)
+5. Fruit-fly host trees close together (Guava, Mango, Citrus) = AVOID (multiplies fruit fly pressure)
+6. Allium crops (Onion, Garlic) + Legumes nearby = AVOID (root exudates suppress rhizobium nodulation)
+=========================================================
+
+=========================================================
+   CROP INFORMATION - SOUTH MAHARASHTRA
+   (Kolhapur, Sangli, Satara, Solapur, Pune belt)
+=========================================================
+
+#########################################################
+CATEGORY: CEREALS / MILLETS
+#########################################################
+
+---------------------------------------------------------
+CROP: WHEAT
+---------------------------------------------------------
+Variety Types      : NIAW-34, HD-2189, HD-2987, GW-322, Tryambak (NIAW-301), Lokwan
+Sowing Season       : Rabi (Oct-Nov, after monsoon withdrawal)
+Harvest Season      : Feb-March
+Soil Type           : Medium-deep black soil, well drained, pH 6.5-7.5
+Water Requirement   : Moderate-High; 4-6 irrigations (crown root, tillering, flowering, grain filling stages)
+Common Diseases     : Rust (yellow/brown/black), Karnal bunt, Loose smut, Powdery mildew
+Common Pests        : Aphids, Termites, Armyworm
+Fertilizer (NPK)    : 120:60:40 kg/ha (N in split doses - basal + top dressing at tillering)
+Good Companion Crops: Gram (Chana), Mustard - different root depth, low competition, both rabi season
+Avoid Growing With  : Sugarcane, Rice (both heavy water users, waterlogging risk for wheat)
+Reason              : Wheat needs dry, cool conditions with controlled irrigation; standing water crops cause root rot and poor grain fill.
+
+---------------------------------------------------------
+CROP: JOWAR (SORGHUM)
+---------------------------------------------------------
+Variety Types      : CSH-16, CSH-25, M-35-1 (Solapur Rabi jowar - famous), Phule Vasudha, Phule Anuradha
+Sowing Season       : Kharif (June-July) and Rabi (Sept-Oct, Solapur belt mainly grows Rabi jowar)
+Harvest Season      : Kharif - Oct; Rabi - Feb-March
+Soil Type           : Medium to deep black soil, well drained, moisture retentive (ideal for Solapur's low rainfall)
+Water Requirement   : Low-Moderate (drought tolerant); grown mostly on residual soil moisture in rabi
+Common Diseases     : Grain mold, Charcoal rot, Downy mildew, Anthracnose
+Common Pests        : Shoot fly, Stem borer, Earhead midge
+Fertilizer (NPK)    : 80:40:40 kg/ha (hybrid); 60:30:30 kg/ha (local)
+Good Companion Crops: Tur (Pigeon pea), Moong, Urad - legumes fix nitrogen, jowar gives support structure
+Avoid Growing With  : Maize, Bajra (same Poaceae family, nutrient & pest competition)
+Reason              : Same-family cereals compete for nutrients and share pest/disease buildup in soil.
+
+---------------------------------------------------------
+CROP: BAJRA (PEARL MILLET)
+---------------------------------------------------------
+Variety Types      : Shraddha, Saburi, ICTP-8203, HHB-67
+Sowing Season       : Kharif (June-July), suited to low rainfall zones like Solapur, Sangli plains
+Harvest Season      : Sept-Oct
+Soil Type           : Light sandy loam to medium soil, tolerates poor/marginal soil, well drained
+Water Requirement   : Low (most drought-hardy cereal); rainfed mostly
+Common Diseases     : Downy mildew (green ear disease), Ergot, Smut
+Common Pests        : Shoot fly, Stem borer, Blister beetle
+Fertilizer (NPK)    : 60:30:20 kg/ha
+Good Companion Crops: Moong, Cowpea, Groundnut - legumes improve soil nitrogen
+Avoid Growing With  : Jowar, Maize (same cereal family - competition + shared pest risk)
+Reason              : Grass-family crops compete heavily for nitrogen and sunlight if grown together.
+
+---------------------------------------------------------
+CROP: RICE (PADDY)
+---------------------------------------------------------
+Variety Types      : Sindhu, Karjat-3, Indrayani (very popular in Satara-Kolhapur belt), Ratnagiri-24
+Sowing Season       : Kharif (June - transplanting in July), suited to high rainfall Kolhapur/Satara belt
+Harvest Season      : Oct-Nov
+Soil Type           : Clayey/clay-loam, water-retentive soil, low permeability preferred
+Water Requirement   : Very High; standing water 5-10 cm needed most of duration
+Common Diseases     : Blast, Bacterial leaf blight, Sheath blight, Brown spot
+Common Pests        : Stem borer, Leaf folder, Gall midge, Brown plant hopper
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Azolla (bio-fertilizer, same flooded field), fish farming (rice-fish system)
+Avoid Growing With  : Wheat, Gram, Tur in same field/season (opposite water needs)
+Reason              : Waterlogging from rice fields damages dryland crop roots; works only in rotation, not intercropping.
+
+---------------------------------------------------------
+CROP: RAGI (FINGER MILLET)
+---------------------------------------------------------
+Variety Types      : Dapoli-1, Phule Nachani, Indaf-5, Indaf-9 (suited to hilly Ghats areas)
+Sowing Season       : Kharif (June-July), grown in hilly/high rainfall pockets of Satara, Kolhapur Ghats
+Harvest Season      : Oct-Nov
+Soil Type           : Red-brown hilly soil to medium black soil, well drained, tolerates poor fertility
+Water Requirement   : Low-Moderate, rainfed, drought tolerant once established
+Common Diseases     : Blast disease, Leaf spot, Smut
+Common Pests        : Stem borer, Aphids, Earhead worm
+Fertilizer (NPK)    : 50:40:25 kg/ha
+Good Companion Crops: Tur, Moong, Niger (Ghats belt mixed cropping)
+Avoid Growing With  : Other tall cereals like Maize (light competition on sloped/hilly land)
+Reason              : Ragi is short and shade-sensitive; taller cereals block sunlight on hilly terraced fields.
+
+#########################################################
+CATEGORY: PULSES
+#########################################################
+
+---------------------------------------------------------
+CROP: TUR (PIGEON PEA)
+---------------------------------------------------------
+Variety Types      : BDN-711, BDN-716, ICPL-87119 (Asha), Vipula
+Sowing Season       : Kharif (June-July), long duration crop (5-7 months)
+Harvest Season      : Dec-Feb
+Soil Type           : Medium to deep black soil, well drained, deep-rooted crop
+Water Requirement   : Low-Moderate (rainfed mostly, drought tolerant once established)
+Common Diseases     : Fusarium wilt, Sterility mosaic disease
+Common Pests        : Pod borer (Helicoverpa), Pod fly
+Fertilizer (NPK)    : 25:50:30 kg/ha (low N since nitrogen fixer)
+Good Companion Crops: Soybean, Jowar, Bajra, Moong, Urad
+Avoid Growing With  : Gram (another deep-rooted long-duration legume in same season)
+Reason              : Root zone competition between two slow, similar-need legumes gives no complementary benefit.
+
+---------------------------------------------------------
+CROP: MOONG (GREEN GRAM)
+---------------------------------------------------------
+Variety Types      : BM-4, BPMR-145, Vaibhav, Kopergaon
+Sowing Season       : Kharif (June-July) & Summer (March-April, short duration ~60-65 days)
+Harvest Season      : Sept (kharif) / May-June (summer)
+Soil Type           : Well-drained sandy loam to medium black soil
+Water Requirement   : Low; sensitive to waterlogging
+Common Diseases     : Yellow mosaic virus, Powdery mildew, Cercospora leaf spot
+Common Pests        : Whitefly, Aphids, Pod borer
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Jowar, Bajra, Maize, Cotton, Sugarcane (early filler crop)
+Avoid Growing With  : Urad at same density in same plot
+Reason              : Both are similar short-duration legumes competing for the same niche - little complementary value.
+
+---------------------------------------------------------
+CROP: URAD (BLACK GRAM)
+---------------------------------------------------------
+Variety Types      : TAU-1, PDU-1, BDU-1, AKU-15
+Sowing Season       : Kharif (June-July)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained loamy soil, moderate fertility
+Water Requirement   : Low-Moderate
+Common Diseases     : Yellow mosaic virus, Leaf crinkle, Powdery mildew
+Common Pests        : Whitefly, Aphids, Thrips
+Fertilizer (NPK)    : 20:40:20 kg/ha
+Good Companion Crops: Cotton, Jowar, Maize, Sugarcane (early filler crop)
+Avoid Growing With  : Moong (same reason as above - overlapping niche)
+Reason              : Same crop duration & shared yellow mosaic virus risk increases disease spread in dense mix.
+
+---------------------------------------------------------
+CROP: GRAM (CHANA / CHICKPEA)
+---------------------------------------------------------
+Variety Types      : Vijay, Vishal, Digvijay, JAKI-9218
+Sowing Season       : Rabi (Oct-Nov)
+Harvest Season      : Feb-March
+Soil Type           : Medium-deep black soil, well drained, retains residual moisture
+Water Requirement   : Low (mostly grown on residual soil moisture, 1-2 irrigations if needed)
+Common Diseases     : Fusarium wilt, Ascochyta blight, Root rot
+Common Pests        : Pod borer (Helicoverpa armigera) - major pest
+Fertilizer (NPK)    : 25:50:20 kg/ha
+Good Companion Crops: Wheat, Jowar (rabi), Safflower
+Avoid Growing With  : Rice, Sugarcane residual-moisture fields
+Reason              : Gram is highly sensitive to excess soil moisture, causing root rot; needs dry rabi conditions.
+
+---------------------------------------------------------
+CROP: VAL (FIELD BEAN)
+---------------------------------------------------------
+Variety Types      : Konkan Bushan, Pusa Sem-2, local Deccan flat bean types
+Sowing Season       : Kharif-Rabi transition (Aug-Sept), grown as vine/bush crop
+Harvest Season      : Dec-Jan
+Soil Type           : Well-drained medium black to loamy soil
+Water Requirement   : Low-Moderate, drought tolerant once established
+Common Diseases     : Rust, Powdery mildew, Bacterial blight
+Common Pests        : Pod borer, Aphids
+Fertilizer (NPK)    : 25:50:25 kg/ha
+Good Companion Crops: Jowar, Maize (used as trellis/support for climbing vine type)
+Avoid Growing With  : Other trailing legumes like Cowpea in same row (competes for same trellis space and pollinators)
+Reason              : Similar climbing habit crops overcrowd support structures and compete for light.
+
+#########################################################
+CATEGORY: CASH CROPS
+#########################################################
+
+---------------------------------------------------------
+CROP: SUGARCANE
+---------------------------------------------------------
+Variety Types      : Co-86032, CoM-0265, Co-94012 (Kolhapur-Sangli belt famous for high yield)
+Sowing Season       : Year-round possible; best - Jan-Feb (Suru) or Oct (Adsali)
+Harvest Season      : 10-12 months after planting
+Soil Type           : Deep, fertile, well-drained loamy to clay-loam soil, high water retention
+Water Requirement   : Very High (assured irrigation needed - canal/well fed, suits Kolhapur-Sangli's water-rich belt)
+Common Diseases     : Red rot, Smut, Wilt
+Common Pests        : Early shoot borer, Top borer, Pyrilla
+Fertilizer (NPK)    : 250:115:115 kg/ha
+Good Companion Crops: Onion, Coriander, Potato, Moong (short-duration intercrop in early growth stage)
+Avoid Growing With  : Any other tall, long-duration crop like Cotton or Tur
+Reason              : Sugarcane's long cycle and heavy water demand overwhelms crops with different water/light needs.
+
+---------------------------------------------------------
+CROP: COTTON
+---------------------------------------------------------
+Variety Types      : Bt Cotton hybrids (RCH-2, Bunny Bt), Non-Bt: AKA-8401
+Sowing Season       : Kharif (May end-June, before monsoon with pre-monsoon irrigation)
+Harvest Season      : Oct-Jan (multiple pickings)
+Soil Type           : Deep black cotton soil (regur), high water retention, pH 6.5-8.0
+Water Requirement   : Moderate-High; sensitive to drought and waterlogging at flowering
+Common Diseases     : Bacterial blight, Wilt, Leaf curl virus (via whitefly), Root rot
+Common Pests        : Bollworm (Pink, American, Spotted), Whitefly, Jassids
+Fertilizer (NPK)    : 100:50:50 kg/ha (split doses)
+Good Companion Crops: Moong, Urad, Soybean (intercrop before canopy closes)
+Avoid Growing With  : Okra/Bhindi nearby (same family Malvaceae - shared whitefly, jassid, bollworm pests)
+Reason              : Same-family crops act as pest bridges, increasing infestation on both.
+
+---------------------------------------------------------
+CROP: SOYBEAN
+---------------------------------------------------------
+Variety Types      : JS-335, JS-9560, MAUS-71
+Sowing Season       : Kharif (June-July, with monsoon onset)
+Harvest Season      : Sept-Oct
+Soil Type           : Well-drained medium-black soil, pH 6.0-7.5
+Water Requirement   : Moderate; very sensitive to waterlogging especially at germination
+Common Diseases     : Yellow mosaic virus, Rhizoctonia root rot, Rust
+Common Pests        : Stem fly, Girdle beetle, Defoliators
+Fertilizer (NPK)    : 30:60:30 kg/ha (low N, nitrogen-fixing crop)
+Good Companion Crops: Tur (common combo, e.g. 6:2 row ratio), Maize
+Avoid Growing With  : Cotton in same row system (differing growth duration causes shading)
+Reason              : Cotton grows taller/longer duration and shades soybean; better as separate strips or rotation.
+
+---------------------------------------------------------
+CROP: GROUNDNUT
+---------------------------------------------------------
+Variety Types      : TAG-24, JL-24, Phule Bharat, ICGV-91114
+Sowing Season       : Kharif (June-July), Summer (Jan-Feb with irrigation)
+Soil Type           : Well-drained sandy loam soil, light textured, pH 6.0-7.0 (pod development needs loose soil)
+Water Requirement   : Moderate; critical at flowering/pegging stage
+Common Diseases     : Tikka leaf spot, Collar rot, Rust
+Common Pests        : Leaf miner, White grub, Aphids
+Fertilizer (NPK)    : 25:50:75 kg/ha (high K for pod development, gypsum recommended)
+Good Companion Crops: Tur, Bajra, Castor (border crop)
+Avoid Growing With  : Heavy clay-soil-loving crops like Rice in rotation without soil correction
+Reason              : Groundnut pod formation is hampered in compact/clayey soil; needs loose well-aerated soil rice fields lack.
+
+---------------------------------------------------------
+CROP: TURMERIC
+---------------------------------------------------------
+Variety Types      : Selam, Rajapuri, Krishna (Sangli famous for Rajapuri turmeric)
+Sowing Season       : May-June (with pre-monsoon irrigation)
+Harvest Season      : Jan-March (8-9 month duration)
+Soil Type           : Well-drained fertile loamy soil rich in organic matter, pH 6.0-7.5
+Water Requirement   : Moderate-High, frequent irrigation, avoid waterlogging
+Common Diseases     : Rhizome rot, Leaf spot, Leaf blotch
+Common Pests        : Shoot borer, Rhizome scale
+Fertilizer (NPK)    : 60:50:120 kg/ha (high K for rhizome development)
+Good Companion Crops: Chilli, Onion, Coriander (grown along field borders)
+Avoid Growing With  : Ginger in same plot (same rhizome rot pathogens overlap heavily)
+Reason              : Both rhizome crops share soil-borne disease susceptibility, increasing infection risk when grown together.
+
+---------------------------------------------------------
+CROP: GRAPES
+---------------------------------------------------------
+Variety Types      : Thompson Seedless, Sonaka, Sharad Seedless (Sangli-Solapur major grape belt)
+Sowing Season       : Planting - June-July, pruning done twice a year (Oct & April) for fruiting cycles
+Soil Type           : Well-drained deep loamy to medium black soil, pH 6.5-7.5, avoid waterlogged soil
+Water Requirement   : Moderate, drip irrigation preferred, precise water control needed for fruit quality
+Common Diseases     : Downy mildew, Powdery mildew, Anthracnose
+Common Pests        : Thrips, Mealybug, Flea beetle
+Fertilizer (NPK)    : 400-800 g N + P + K per vine/year (varies by age, drip-fertigation common)
+Good Companion Crops: Marigold (border, pest repellent), short duration vegetables in initial establishment years
+Avoid Growing With  : Deep-rooted competing perennials like Sugarcane nearby (root zone and nutrient competition)
+Reason              : Grape vines have extensive lateral roots; competing perennial crops nearby reduce nutrient/water availability.
+
+#########################################################
+CATEGORY: VEGETABLES
+#########################################################
+
+---------------------------------------------------------
+CROP: ONION
+---------------------------------------------------------
+Variety Types      : N-53, Bhima Super, Bhima Red, Agrifound Light Red (Solapur, Pune large scale belt)
+Sowing Season       : Kharif (June), Late Kharif (Sept), Rabi (Nov-Dec, main season)
+Soil Type           : Well-drained loamy soil, pH 6.0-7.5, avoid heavy clay
+Water Requirement   : Moderate, light frequent irrigation, sensitive to waterlogging
+Common Diseases     : Purple blotch, Downy mildew, Basal rot
+Common Pests        : Thrips (major pest), Onion maggot
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Tomato, Brinjal, Cabbage, Sugarcane (border/early intercrop)
+Avoid Growing With  : Beans/legume vegetables close by
+Reason              : Onion root exudates can inhibit rhizobium bacteria needed for legume nitrogen fixation.
+
+---------------------------------------------------------
+CROP: TOMATO
+---------------------------------------------------------
+Variety Types      : Bhagyashree, Dhanashree, Abhinav, hybrid Rakshak
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov - most common), Summer (Jan-Feb)
+Soil Type           : Well-drained sandy loam to medium black soil, pH 6.0-7.0
+Water Requirement   : Moderate, regular light irrigation, avoid waterlogging
+Common Diseases     : Early/Late blight, Bacterial wilt, Leaf curl virus
+Common Pests        : Fruit borer, Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Garlic, Coriander, Marigold
+Avoid Growing With  : Brinjal, Chilli, Potato (same Solanaceae family)
+Reason              : Shared fungal/bacterial pathogens and pest profile increase disease spread when grown together.
+
+---------------------------------------------------------
+CROP: BRINJAL (EGGPLANT)
+---------------------------------------------------------
+Variety Types      : Krishna, Pragati, Manjari Gota, Phule Arjun (hybrid)
+Sowing Season       : Year-round (Kharif-June, Rabi-Oct, Summer-Feb)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, frequent light irrigation
+Common Diseases     : Bacterial wilt, Fruit rot, Little leaf disease
+Common Pests        : Fruit & shoot borer (major), Whitefly, Aphids
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander, Marigold
+Avoid Growing With  : Tomato, Chilli (same family Solanaceae)
+Reason              : Same-family crops build up shared soil pathogens and pest populations rapidly.
+
+---------------------------------------------------------
+CROP: CHILLI
+---------------------------------------------------------
+Variety Types      : Jwala, Byadgi, Phule Mukta, Agnirekha
+Sowing Season       : Kharif (June-July), Rabi (Oct-Nov)
+Soil Type           : Well-drained sandy loam to black soil, pH 6.0-7.0
+Water Requirement   : Moderate, sensitive to both drought and waterlogging
+Common Diseases     : Leaf curl virus, Anthracnose (fruit rot), Powdery mildew
+Common Pests        : Thrips, Mites, Fruit borer
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Onion, Coriander, Turmeric border
+Avoid Growing With  : Tomato, Brinjal, Potato (Solanaceae family)
+Reason              : Family-level pest and disease overlap increases infection risk.
+
+---------------------------------------------------------
+CROP: OKRA (BHINDI)
+---------------------------------------------------------
+Variety Types      : Parbhani Kranti, Phule Utkarsha, Arka Anamika
+Sowing Season       : Kharif (June-July), Summer (Feb-March)
+Soil Type           : Well-drained loamy soil rich in organic matter
+Water Requirement   : Moderate, regular irrigation in summer crop
+Common Diseases     : Yellow vein mosaic virus (major), Powdery mildew
+Common Pests        : Fruit borer, Jassids, Whitefly, Aphids
+Fertilizer (NPK)    : 80:40:40 kg/ha
+Good Companion Crops: Moong, Urad, Onion
+Avoid Growing With  : Cotton nearby (same family Malvaceae)
+Reason              : Family-level pest overlap - whitefly transmits yellow vein mosaic in okra, leaf curl in cotton.
+
+---------------------------------------------------------
+CROP: CABBAGE
+---------------------------------------------------------
+Variety Types      : Golden Acre, Pride of India, hybrid NS-183
+Sowing Season       : Rabi (Sept-Oct transplanting) - cool season crop
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-6.5
+Water Requirement   : Moderate-High, regular irrigation, avoid moisture stress
+Common Diseases     : Black rot, Damping off, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage butterfly larvae
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander, Tomato (border crop)
+Avoid Growing With  : Cauliflower, Radish close together (same family Brassicaceae)
+Reason              : Same family crops draw same pest population, accelerating infestation and disease buildup.
+
+---------------------------------------------------------
+CROP: CAULIFLOWER
+---------------------------------------------------------
+Variety Types      : Pusa Snowball, Sabour Agrahayani, hybrid Pusa Hybrid-2
+Sowing Season       : Rabi (Sept-Oct transplanting)
+Soil Type           : Well-drained fertile loamy soil, pH 6.0-7.0
+Water Requirement   : Moderate-High, consistent moisture required for curd formation
+Common Diseases     : Black rot, Downy mildew, Club root
+Common Pests        : Diamondback moth, Aphids, Cabbage worm
+Fertilizer (NPK)    : 120:60:60 kg/ha
+Good Companion Crops: Onion, Coriander
+Avoid Growing With  : Cabbage, Radish, Mustard nearby (same Brassica family)
+Reason              : Shared family pests and diseases intensify when grown adjacent.
+
+---------------------------------------------------------
+CROP: CUCUMBER
+---------------------------------------------------------
+Variety Types      : Poinsette, Himangi, Phule Shubhangi
+Sowing Season       : Summer (Feb-March), Kharif (June-July)
+Soil Type           : Well-drained sandy loam rich in organic matter, pH 6.0-7.0
+Water Requirement   : High, frequent light irrigation, sensitive to moisture stress
+Common Diseases     : Powdery mildew, Downy mildew, Mosaic virus
+Common Pests        : Fruit fly, Red pumpkin beetle, Aphids
+Fertilizer (NPK)    : 80:40:40 kg/ha
+Good Companion Crops: Maize (trellis support), Beans
+Avoid Growing With  : Pumpkin, Bottle gourd close together (same Cucurbitaceae family)
+Reason              : Same family cucurbits attract identical pests and can cross-pollinate affecting fruit quality.
+
+---------------------------------------------------------
+CROP: GARLIC
+---------------------------------------------------------
+Variety Types      : Agrifound White, Godavari, Yamuna Safed (Kolhapur belt known for garlic)
+Sowing Season       : Rabi (Oct-Nov)
+Harvest Season      : Feb-March
+Soil Type           : Well-drained loamy soil, pH 6.0-7.0, avoid heavy clay
+Water Requirement   : Moderate, light frequent irrigation, sensitive to waterlogging
+Common Diseases     : Purple blotch, White rot, Downy mildew
+Common Pests        : Thrips, Mites
+Fertilizer (NPK)    : 100:50:50 kg/ha
+Good Companion Crops: Tomato, Brinjal, Cabbage (repels many pests as companion)
+Avoid Growing With  : Beans/Peas nearby (same as onion - inhibits legume nodulation)
+Reason              : Allium root exudates suppress rhizobium activity needed for legume nitrogen fixation.
+
+#########################################################
+CATEGORY: FRUITS
+#########################################################
+
+---------------------------------------------------------
+CROP: GRAPES
+---------------------------------------------------------
+(See Cash Crops section above - Grapes listed there as primary commercial fruit crop of the region)
+
+---------------------------------------------------------
+CROP: POMEGRANATE
+---------------------------------------------------------
+Variety Types      : Bhagwa (Solapur signature variety), Ganesh, Arakta
+Sowing Season       : Planting - June-July or Jan-Feb, perennial tree crop
+Soil Type           : Well-drained, tolerates poor/marginal soil, ideal for Solapur's dry semi-arid belt, pH 6.5-7.5
+Water Requirement   : Low-Moderate (drought tolerant once established, but responds well to drip irrigation for quality fruit)
+Common Diseases     : Bacterial blight, Wilt, Fruit rot
+Common Pests        : Fruit borer, Thrips, Fruit fly
+Fertilizer (NPK)    : 625:250:250 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, Gram (low water pulses between young trees)
+Avoid Growing With  : High water-demand crops like Sugarcane/Banana in same field
+Reason              : Pomegranate is adapted to dry marginal land; heavy-water crops nearby lead to overwatering stress/root rot.
+
+---------------------------------------------------------
+CROP: BANANA
+---------------------------------------------------------
+Variety Types      : Grand Naine, Shrimanti, Basrai
+Sowing Season       : Year-round planting possible, best - June or Oct-Nov
+Soil Type           : Deep, fertile, well-drained loamy soil, pH 6.5-7.5, high organic matter
+Water Requirement   : Very High, needs assured irrigation (drip preferred)
+Common Diseases     : Panama wilt, Sigatoka leaf spot, Bunchy top virus
+Common Pests        : Banana weevil, Aphids, Nematodes
+Fertilizer (NPK)    : 200:60:200 g/plant/year
+Good Companion Crops: Turmeric, Coriander, Marigold (shade-tolerant intercrops)
+Avoid Growing With  : Other heavy-water perennial trees close together
+Reason              : Root competition for limited irrigation water between high-demand perennials.
+
+---------------------------------------------------------
+CROP: GUAVA
+---------------------------------------------------------
+Variety Types      : Sardar (L-49), Allahabad Safeda, Lalit
+Sowing Season       : Planting - June-July or Feb-March, perennial tree crop
+Soil Type           : Adaptable to wide soil range, prefers well-drained loamy soil, pH 6.5-7.5
+Water Requirement   : Moderate, drought tolerant once established
+Common Diseases     : Wilt, Anthracnose, Fruit rot
+Common Pests        : Fruit fly (major), Bark eating caterpillar, Mealybug
+Fertilizer (NPK)    : 600:250:250 g/tree/year (mature tree)
+Good Companion Crops: Moong, Urad, vegetables (intercropped in early orchard years)
+Avoid Growing With  : Citrus/Mango close by (both attract fruit fly heavily)
+Reason              : Guava and other fruit-fly host trees multiply infestation pressure when planted close together.
+
+---------------------------------------------------------
+CROP: CUSTARD APPLE (SITAPHAL)
+---------------------------------------------------------
+Variety Types      : Balanagar, Arka Sahan, Phule Purandar
+Sowing Season       : Planting - June-July (monsoon), perennial
+Soil Type           : Well-drained, even marginal/rocky soil tolerant, pH 6.0-7.5
+Water Requirement   : Low (drought hardy, suited to dryland belt)
+Common Diseases     : Fruit rot, Leaf spot, Diplodia rot
+Common Pests        : Mealybug (major), Fruit borer
+Fertilizer (NPK)    : 300:150:150 g/tree/year
+Good Companion Crops: Tur, Moong, Gram (low water pulses between young trees)
+Avoid Growing With  : High water-demand crops like Sugarcane/Banana in same field
+Reason              : Adapted to dry marginal land; overwatering from neighboring heavy-water crops causes root rot.
+
+---------------------------------------------------------
+CROP: MANGO
+---------------------------------------------------------
+Variety Types      : Alphonso (Konkan-adjoining Satara belt), Kesar, Dashehari
+Sowing Season       : Planting - June-July (monsoon onset), perennial
+Soil Type           : Deep, well-drained loamy soil, pH 5.5-7.5
+Water Requirement   : Moderate, drought tolerant once mature, needs water at flowering/fruit set
+Common Diseases     : Powdery mildew, Anthracnose, Malformation
+Common Pests        : Mango hopper, Fruit fly, Mealybug
+Fertilizer (NPK)    : 1000:500:1000 g/tree/year (mature tree)
+Good Companion Crops: Legume cover crops (Moong, Urad) in initial orchard years
+Avoid Growing With  : Guava close by (shared fruit fly pest pressure)
+Reason              : Fruit-fly cross infestation risk increases in mixed orchards of host trees.
+
+=========================================================
+GENERAL INTERCROPPING RULE OF THUMB
+=========================================================
+1. Cereal + Legume = GOOD (legume fixes nitrogen for cereal, different root depths, no direct competition)
+2. Same family crops together = AVOID (shared pests/diseases build up faster, nutrient competition)
+3. High water crop + Low water crop in same field = AVOID (conflicting irrigation schedules stress one crop)
+4. Tall/long-duration crop + short-duration filler crop = GOOD (efficient land/light use, e.g., Sugarcane + Onion, Tur + Moong)
+5. Fruit-fly host trees close together (Guava, Citrus, Mango) = AVOID (multiplies fruit fly pressure)
+6. Rhizome crops (Turmeric + Ginger) together = AVOID (shared rhizome rot pathogens)
+=========================================================
+
+====================================================
+CROP KNOWLEDGE BASE - WESTERN MAHARASHTRA
+====================================================
+
+====================================================
+SECTION 1: CEREALS / MILLETS
+====================================================
+
+--- WHEAT ---
+Type: Cereal (Rabi crop)
+Varieties: Lokwan (local popular type), HD-2189, HD-2967, NIAW-34, Sharbati
+Sowing Season: Rabi (October - November), harvested Feb-March
+Soil Type: Well-drained black soil (medium to deep), loamy soil
+Water Requirement: Medium; 4-6 irrigations (crown root stage most critical)
+Common Diseases: Rust (yellow/brown/black), Powdery mildew, Loose smut
+Fertilizer: NPK ratio approx 120:60:40 kg/ha; Urea in split doses, DAP at sowing
+Good Companion Crops: Gram, Mustard (grown in rotation, not same field usually)
+Avoid Growing With: Rice (different water needs - rice needs flooding, wheat needs dry soil)
+Notes: Needs cool climate for growth, warm for ripening
+
+--- JOWAR (Sorghum) ---
+Type: Cereal / Millet (Kharif & Rabi both)
+Varieties: Maldandi (M-35-1) / Mangalwedha Jowar (GI tagged, Solapur), CSH-16, Phule Vasudha, Phule Revati
+Sowing Season: Kharif (June-July) and Rabi (Sept-Oct)
+Soil Type: Medium to deep black soil, well-drained
+Water Requirement: Low to medium; drought-tolerant crop
+Common Diseases: Grain mold, Charcoal rot, Shoot fly, Downy mildew
+Fertilizer: NPK 80:40:40 kg/ha
+Good Companion Crops: Tur (Pigeon pea) - intercropping common in this region
+Avoid Growing With: Maize (both are heavy nitrogen feeders, compete for same nutrients)
+Notes: Most important crop in Solapur district; over 50% of cultivated area (with sugarcane)
+
+--- BAJRA (Pearl Millet) ---
+Type: Cereal / Millet (Kharif crop)
+Varieties: Shraddha, Saburi, ICTP-8203, HHB-67
+Sowing Season: Kharif (June-July)
+Soil Type: Light sandy loam to medium soil; tolerates poor soil
+Water Requirement: Low; highly drought resistant
+Common Diseases: Downy mildew, Ergot, Smut
+Fertilizer: NPK 40:20:20 kg/ha (low input crop)
+Good Companion Crops: Groundnut, Moong (intercropping)
+Avoid Growing With: Sugarcane (bajra is short duration, sugarcane long duration - land use mismatch)
+Notes: Best suited for rainfed, low-water areas like parts of Solapur, Sangli
+
+--- RICE (Paddy) ---
+Type: Cereal (Kharif crop, needs standing water)
+Varieties: Indrayani (very popular in western Maharashtra), Ratna, Jaya, Basmati types
+Sowing Season: Kharif (June - July transplanting)
+Soil Type: Clayey soil, water-retentive soil
+Water Requirement: High; needs standing water/flooded fields
+Common Diseases: Blast, Bacterial leaf blight, Sheath blight
+Fertilizer: NPK 100:50:50 kg/ha
+Good Companion Crops: Azolla (biofertilizer, grown together in flooded fields)
+Avoid Growing With: Bajra, Jowar (opposite water needs - these are drought crops)
+Notes: Grown in western Satara, Kolhapur (higher rainfall pockets)
+
+--- MAIZE ---
+Type: Cereal (Kharif & Rabi both)
+Varieties: African Tall, Ganga Safed-2, Hybrid maize varieties (local seed companies)
+Sowing Season: Kharif (June-July) and Rabi (Oct-Nov)
+Soil Type: Well-drained loamy soil
+Water Requirement: Medium
+Common Diseases: Leaf blight, Stalk rot, Fall armyworm (pest)
+Fertilizer: NPK 120:60:40 kg/ha (heavy nitrogen feeder)
+Good Companion Crops: Beans/Pulses (legumes fix nitrogen, maize uses it), Cucumber
+Avoid Growing With: Jowar (compete for same nutrients and space)
+Notes: Growing importance in Pune, Ahmednagar, Kolhapur districts
+
+--- RAGI (Finger Millet) ---
+Type: Cereal / Millet
+Varieties: Local Kolhapur/Ahmednagar hill varieties, GPU-28, Indaf-9
+Sowing Season: Traditionally Kharif (June-July); "summer ragi" now being tried in Kolhapur
+Soil Type: Red/lateritic soil, hilly regions, poor soil tolerant
+Water Requirement: Low; drought-resistant, hardy crop
+Common Diseases: Blast disease, Smut
+Fertilizer: NPK 40:20:20 kg/ha (low-input crop)
+Good Companion Crops: Pulses (grown in mixed cropping traditionally)
+Avoid Growing With: Sugarcane (different soil/water needs entirely)
+Notes: Nutritionally rich but historically low institutional support; growing in Kolhapur, Ahmednagar, Konkan hills
+
+====================================================
+SECTION 2: PULSES
+====================================================
+
+--- TUR (Pigeon Pea / Arhar) ---
+Type: Pulse (Kharif crop, long duration)
+Varieties: BSMR-736, BDN-708, ICPL-87
+Sowing Season: Kharif (June-July), harvested Dec-Jan
+Soil Type: Medium to deep well-drained soil
+Water Requirement: Low to medium; drought tolerant once established
+Common Diseases: Wilt, Sterility mosaic disease, Pod borer (pest)
+Fertilizer: NPK 25:50:00 kg/ha (low nitrogen needed - fixes its own)
+Good Companion Crops: Jowar, Bajra, Cotton (common intercrop in this region)
+Avoid Growing With: Other pulses in same season (disease/pest buildup, poor rotation)
+Notes: Nitrogen-fixing crop, improves soil health - good for rotation
+
+--- GRAM (Chana / Chickpea) ---
+Type: Pulse (Rabi crop)
+Varieties: Vijay, Digvijay, Vishal, JAKI-9218
+Sowing Season: Rabi (Oct-Nov)
+Soil Type: Well-drained loamy to black soil
+Water Requirement: Low; mostly relies on residual moisture
+Common Diseases: Wilt, Blight, Pod borer
+Fertilizer: NPK 20:40:00 kg/ha
+Good Companion Crops: Wheat, Mustard (rotation crop after Kharif crops)
+Avoid Growing With: Rice (rice fields too wet for gram)
+Notes: Nitrogen-fixing; good rotation crop after Jowar/Bajra
+
+--- URAD (Black Gram) ---
+Type: Pulse (Kharif crop, short duration)
+Varieties: TAU-1, PDU-1, Local varieties
+Sowing Season: Kharif (June-July)
+Soil Type: Well-drained loamy soil
+Water Requirement: Low to medium
+Common Diseases: Yellow mosaic virus, Leaf spot, Powdery mildew
+Fertilizer: NPK 20:40:00 kg/ha
+Good Companion Crops: Maize, Cotton (intercropping)
+Avoid Growing With: Moong (same family, same pest/disease risk if grown together repeatedly)
+Notes: Short duration (70-90 days), good for crop rotation
+
+--- MOONG (Green Gram) ---
+Type: Pulse (Kharif / summer crop)
+Varieties: Vaibhav, Kopergaon, BM-4
+Sowing Season: Kharif (June-July) or summer (Feb-March with irrigation)
+Soil Type: Well-drained sandy loam to loamy soil
+Water Requirement: Low
+Common Diseases: Yellow mosaic virus, Cercospora leaf spot
+Fertilizer: NPK 20:40:00 kg/ha
+Good Companion Crops: Bajra, Maize
+Avoid Growing With: Urad (same disease/pest susceptibility)
+Notes: Fast growing (60-65 days), nitrogen-fixing
+
+--- MATKI (Moth Bean) ---
+Type: Pulse (Kharif crop)
+Varieties: Local Satara/rainfed belt varieties
+Sowing Season: Kharif (June-July)
+Soil Type: Sandy to sandy loam, tolerates poor soil
+Water Requirement: Very low; highly drought tolerant
+Common Diseases: Yellow mosaic virus, Powdery mildew
+Fertilizer: NPK 15:30:00 kg/ha (minimal input crop)
+Good Companion Crops: Bajra (both drought-tolerant, grown together in dry belts)
+Avoid Growing With: Rice (opposite water requirement)
+Notes: Traditional pulse of Satara dry-belt farmers
+
+====================================================
+SECTION 3: OILSEEDS
+====================================================
+
+--- GROUNDNUT (Peanut) ---
+Type: Oilseed (Kharif & summer crop)
+Varieties: TAG-24, TG-26, SB-11, Phule Bharati
+Sowing Season: Kharif (June-July) or Summer (Jan-Feb with irrigation)
+Soil Type: Well-drained sandy loam
+Water Requirement: Medium
+Common Diseases: Tikka leaf spot, Collar rot, Rust
+Fertilizer: NPK 25:50:00 kg/ha (low nitrogen - fixes its own)
+Good Companion Crops: Bajra, Cotton (intercropping common)
+Avoid Growing With: Other legumes repeatedly (soil-borne disease buildup)
+Notes: Sangli, Solapur are notable groundnut belts
+
+--- SOYBEAN ---
+Type: Oilseed (Kharif crop)
+Varieties: JS-335, MAUS-71, Phule Sangam
+Sowing Season: Kharif (June-July)
+Soil Type: Well-drained medium to deep black soil
+Water Requirement: Medium
+Common Diseases: Yellow mosaic virus, Rust, Pod blight
+Fertilizer: NPK 30:60:30 kg/ha
+Good Companion Crops: Maize, Tur (intercropping)
+Avoid Growing With: Cotton (compete for similar nutrients, pest overlap - bollworm can affect both)
+Notes: Rising crop in Satara, Sangli belt
+
+--- SAFFLOWER (Kardai) ---
+Type: Oilseed (Rabi crop)
+Varieties: Bhima, Sharda, PBNS-12
+Sowing Season: Rabi (Sept-Oct)
+Soil Type: Deep black soil, well-drained
+Water Requirement: Very low; relies on residual moisture
+Common Diseases: Wilt, Aphid infestation, Alternaria blight
+Fertilizer: NPK 40:20:00 kg/ha
+Good Companion Crops: Gram (grown together in Rabi mixed cropping)
+Avoid Growing With: Sugarcane (safflower needs dry soil, sugarcane needs continuous moisture)
+Notes: Common in Solapur rainfed rabi belt
+
+--- SUNFLOWER ---
+Type: Oilseed (Kharif, Rabi, and Summer - flexible)
+Varieties: Modern hybrid (MSFH-17), LSFH-171
+Sowing Season: Multi-season - Kharif, Rabi, or Summer
+Soil Type: Well-drained loamy to black soil
+Water Requirement: Medium
+Common Diseases: Head rot, Alternaria blight, Downy mildew
+Fertilizer: NPK 60:30:30 kg/ha
+Good Companion Crops: Groundnut (rotation crop)
+Avoid Growing With: Other tall crops nearby (shading affects flowering)
+Notes: Grown across Solapur belt as Rabi oilseed
+
+--- SESAME (Til) ---
+Type: Oilseed (Kharif / summer crop)
+Varieties: Phule Til-1, AKT-101, Local varieties
+Sowing Season: Kharif (June-July) or Summer (Feb-March)
+Soil Type: Well-drained sandy loam
+Water Requirement: Low
+Common Diseases: Phyllody disease, Leaf spot, Powdery mildew
+Fertilizer: NPK 25:25:00 kg/ha (low input)
+Good Companion Crops: Tur, Bajra (intercropping)
+Avoid Growing With: Waterlogged crops like rice (needs dry conditions)
+Notes: Minor but valuable oilseed, short duration crop
+
+====================================================
+SECTION 4: CASH CROPS
+====================================================
+
+--- SUGARCANE (Ganna) ---
+Type: Cash crop (long duration, 12-18 months)
+Varieties: Co 8014 (Mahalaxmi), Co 92005, Co 86032 (Nira) - all popular in Kolhapur/Satara/Sangli
+Sowing Season: Suru (Jan-Feb), Pre-seasonal (Oct-Nov), Adsali (June-July)
+Soil Type: Deep black cotton soil, well-drained but water-retentive
+Water Requirement: Very high; needs continuous irrigation
+Common Diseases: Red rot, Smut, Wilt
+Fertilizer: NPK 250:115:115 kg/ha (heavy feeder crop)
+Good Companion Crops: Onion, Gram (intercropping in early growth stage gaps)
+Avoid Growing With: Bajra, Ragi, Safflower (opposite water needs - these need dry soil)
+Notes: Dominant crop of Kolhapur-Sangli-Satara belt; also used for jaggery (gul) production
+
+--- COTTON (Kapas) ---
+Type: Cash crop (Kharif crop)
+Varieties: Bt cotton hybrids (widely used now), NHH-44, LRA-5166
+Sowing Season: Kharif (May-June, before monsoon onset)
+Soil Type: Black cotton soil (deep, well-drained)
+Water Requirement: Medium; sensitive to both drought and waterlogging
+Common Diseases: Bollworm (pest), Wilt, Leaf curl virus
+Fertilizer: NPK 100:50:50 kg/ha
+Good Companion Crops: Tur, Groundnut, Urad (intercropping common)
+Avoid Growing With: Soybean (shared pest - bollworm affects both, increases infestation risk)
+Notes: Major crop in Solapur, Ahmednagar belt
+
+--- TURMERIC (Haldi) ---
+Type: Cash crop / Spice (long duration, ~8-9 months)
+Varieties: Selam, Rajapuri (well known in western Maharashtra), Phule Swarna
+Sowing Season: April-May (planted with pre-monsoon showers)
+Soil Type: Well-drained loamy to clay-loam soil, rich in organic matter
+Water Requirement: High; needs consistent moisture, not waterlogging
+Common Diseases: Rhizome rot, Leaf spot, Leaf blotch
+Fertilizer: NPK 60:50:120 kg/ha (needs high potash)
+Good Companion Crops: Chilli, Coriander (mixed cropping common)
+Avoid Growing With: Sugarcane (both heavy water users - competes for irrigation resources)
+Notes: Sangli is a famous turmeric trading/auction hub in the region
+
+====================================================
+SECTION 5: FRUITS
+====================================================
+
+--- GRAPES ---
+Type: Fruit (perennial vine crop)
+Varieties: Thompson Seedless, Sonaka, Sharad Seedless
+Sowing Season: Pruning-based cycle; planted June-July, pruned Oct and April
+Soil Type: Well-drained loamy soil, not waterlogged
+Water Requirement: Medium-high, drip irrigation common
+Common Diseases: Downy mildew, Powdery mildew, Anthracnose
+Fertilizer: Heavy organic manure + NPK in split doses through the season
+Good Companion Crops: Not usually intercropped (grown as standalone orchard/vineyard)
+Avoid Growing With: Waterlogging-prone crops nearby (shared irrigation risk)
+Notes: Export-quality grapes grown in Sangli, Solapur belt
+
+--- POMEGRANATE (Anar) ---
+Type: Fruit (perennial)
+Varieties: Bhagwa (most popular, export quality), Ganesh, Mridula
+Sowing Season: Planted June-July or Feb-Mar
+Soil Type: Well-drained soil, tolerates poor/rocky soil well
+Water Requirement: Low-medium; drought tolerant once established
+Common Diseases: Bacterial blight, Wilt, Fruit borer
+Fertilizer: Organic manure + NPK in split doses
+Good Companion Crops: Can be intercropped with pulses in initial years before canopy forms
+Avoid Growing With: Waterlogged crops (pomegranate very sensitive to excess water/root rot)
+Notes: Solapur is a national research hub (NRCP) for pomegranate
+
+--- MANGO ---
+Type: Fruit (perennial tree)
+Varieties: Alphonso (Hapus - premium), Kesar, Local varieties
+Sowing Season: Planted June-July (monsoon) or Feb (with irrigation)
+Soil Type: Deep well-drained soil
+Water Requirement: Medium; needs dry period before flowering
+Common Diseases: Anthracnose, Powdery mildew, Fruit fly
+Fertilizer: Organic manure heavy + NPK split doses
+Good Companion Crops: Can intercrop with vegetables/pulses in early years (before full canopy)
+Avoid Growing With: Waterlogging crops nearby
+Notes: Grown in Ahmednagar and Kolhapur belts, though Konkan is the premium Alphonso zone
+
+--- BANANA ---
+Type: Fruit (perennial, ~12 month cycle)
+Varieties: Grand Naine (most common), Shrimanti, Local varieties
+Sowing Season: Year-round possible; best June-July or Oct-Nov
+Soil Type: Deep, fertile, well-drained loamy soil
+Water Requirement: High; needs regular irrigation
+Common Diseases: Panama wilt, Sigatoka leaf spot, Bunchy top virus
+Fertilizer: Heavy NPK feeder + organic manure
+Good Companion Crops: Turmeric, Vegetables (intercropped in early growth stage)
+Avoid Growing With: Crops needing dry soil (banana needs constant moisture)
+Notes: Grown in Kolhapur eastern belt
+
+--- GUAVA ---
+Type: Fruit (perennial)
+Varieties: Sardar (Lucknow-49), Allahabad Safeda
+Sowing Season: Planted June-July or Feb-Mar
+Soil Type: Adaptable to wide soil range, prefers well-drained
+Water Requirement: Low-medium; hardy tree
+Common Diseases: Wilt, Fruit fly, Anthracnose
+Fertilizer: Organic manure + moderate NPK
+Good Companion Crops: Vegetables/pulses can be grown between rows in early years
+Avoid Growing With: N/A (hardy, adaptable tree - few conflicts)
+Notes: Common in Kolhapur eastern orchards
+
+--- CUSTARD APPLE (Sitaphal) ---
+Type: Fruit (perennial)
+Varieties: Balanagar, Local varieties
+Sowing Season: Planted June-July
+Soil Type: Tolerates poor, rocky, shallow soil well
+Water Requirement: Very low; highly drought tolerant
+Common Diseases: Mealybug, Fruit borer, Leaf spot
+Fertilizer: Minimal - organic manure sufficient
+Good Companion Crops: Grown well in marginal land alongside pulses
+Avoid Growing With: N/A (low-maintenance, few conflicts)
+Notes: Popular low-water crop for dry belt farmers (Ahmednagar, Latur-adjacent areas)
+
+--- CASHEW ---
+Type: Fruit/Nut (perennial tree)
+Varieties: Vengurla varieties (though more Konkan-specific), local types
+Sowing Season: Planted June-July (monsoon)
+Soil Type: Well-drained soil, tolerates lateritic/poor soil
+Water Requirement: Low; drought tolerant once established
+Common Diseases: Tea mosquito bug, Anthracnose, Powdery mildew
+Fertilizer: Organic manure + moderate NPK
+Good Companion Crops: N/A (grown as standalone orchard typically)
+Avoid Growing With: N/A
+Notes: Seen in eastern parts of Kolhapur district in permanent orchards
+
+====================================================
+SECTION 6: VEGETABLES
+====================================================
+
+--- ONION (Kanda) ---
+Type: Vegetable (Rabi & Kharif both)
+Varieties: N-53, Bhima Super, Bhima Red, Bhima Shakti
+Sowing Season: Rabi (Oct-Nov, main crop), also Kharif (June-July)
+Soil Type: Well-drained loamy soil
+Water Requirement: Medium
+Common Diseases: Purple blotch, Thrips (pest), Basal rot
+Fertilizer: NPK 100:50:50 kg/ha
+Good Companion Crops: Sugarcane (intercropped in early stage), Tomato, Cotton
+Avoid Growing With: Beans/legumes directly next to it (can stunt growth of both - allelopathic effect)
+Notes: Major cash crop across Solapur, Ahmednagar, Satara belts
+
+--- TOMATO ---
+Type: Vegetable
+Varieties: Bhima Super, Rupali, Hybrid varieties
+Sowing Season: Year-round with irrigation; best Kharif and Rabi
+Soil Type: Well-drained loamy soil, rich in organic matter
+Water Requirement: Medium; regular but not excess
+Common Diseases: Early blight, Late blight, Fruit borer
+Fertilizer: NPK 100:50:50 kg/ha
+Good Companion Crops: Onion, Garlic, Marigold (pest deterrent companion)
+Avoid Growing With: Potato (same family - shared pest/disease risk, especially blight)
+Notes: Grown widely as cash crop in Satara vegetable belt
+
+--- POTATO ---
+Type: Vegetable
+Varieties: Kufri Jyoti, Kufri Pukhraj
+Sowing Season: Rabi (Oct-Nov)
+Soil Type: Well-drained sandy loam, loose soil
+Water Requirement: Medium
+Common Diseases: Late blight, Early blight, Black scurf
+Fertilizer: NPK 120:60:60 kg/ha
+Good Companion Crops: Beans, Cabbage
+Avoid Growing With: Tomato (same family - shared disease risk)
+Notes: Grown in Satara cooler pockets
+
+--- CABBAGE ---
+Type: Vegetable
+Varieties: Golden Acre, Pride of India, imported hybrid varieties (popular in Kolhapur)
+Sowing Season: Rabi (Oct-Nov best, cool season crop)
+Soil Type: Well-drained fertile loamy soil
+Water Requirement: Medium-high, regular irrigation
+Common Diseases: Black rot, Clubroot, Aphids (pest)
+Fertilizer: NPK 100:50:50 kg/ha
+Good Companion Crops: Onion, Potato (pest-deterrent pairing)
+Avoid Growing With: Tomato (nutrient competition, disease overlap risk)
+Notes: Popular in Kolhapur's Karvir, Radhanagari, Shahuwadi talukas
+
+--- CAULIFLOWER ---
+Type: Vegetable
+Varieties: Pusa Snowball, Local hybrid varieties
+Sowing Season: Rabi (Oct-Nov, cool season crop)
+Soil Type: Well-drained fertile loamy soil
+Water Requirement: Medium-high
+Common Diseases: Black rot, Downy mildew, Aphids
+Fertilizer: NPK 100:60:60 kg/ha
+Good Companion Crops: Onion, Potato
+Avoid Growing With: Same family crops in rotation (cabbage, broccoli - disease buildup)
+Notes: Grown alongside cabbage in Satara/Kolhapur vegetable belts
+
+--- BRINJAL (Eggplant / Vangi) ---
+Type: Vegetable
+Varieties: Manjari Gota, Local hybrid varieties
+Sowing Season: Year-round with irrigation; best Kharif/Rabi
+Soil Type: Well-drained fertile loamy soil
+Water Requirement: Medium
+Common Diseases: Fruit and shoot borer, Bacterial wilt, Verticillium wilt
+Fertilizer: NPK 100:50:50 kg/ha
+Good Companion Crops: Beans, Onion (pest deterrent)
+Avoid Growing With: Tomato, Potato (same family - shared wilt disease risk)
+Notes: Common kitchen-garden and market crop across the region
+
+--- CHILLI (Mirchi) ---
+Type: Vegetable / Spice
+Varieties: Phule Jyoti, Local hot varieties
+Sowing Season: Kharif (June-July) or Rabi with irrigation
+Soil Type: Well-drained loamy soil
+Water Requirement: Medium
+Common Diseases: Leaf curl virus, Anthracnose (die-back), Thrips
+Fertilizer: NPK 100:50:50 kg/ha
+Good Companion Crops: Onion, Turmeric (mixed cropping common)
+Avoid Growing With: Other solanaceous crops (tomato, brinjal - shared pest/disease pressure)
+Notes: Grown widely across Solapur, Kolhapur, Sangli as cash spice crop
+
+--- OKRA (Bhindi) ---
+Type: Vegetable
+Varieties: Parbhani Kranti, Phule Vimukta
+Sowing Season: Kharif (June-July) and Summer (Feb-March)
+Soil Type: Well-drained loamy soil
+Water Requirement: Medium
+Common Diseases: Yellow vein mosaic virus, Fruit borer, Powdery mildew
+Fertilizer: NPK 80:40:40 kg/ha
+Good Companion Crops: Beans, Cucumber
+Avoid Growing With: N/A (fairly adaptable, few strong conflicts)
+Notes: Common short-duration vegetable, fast-growing (50-60 days to first harvest)
+
+--- CUCUMBER (Kakadi) ---
+Type: Vegetable (vine crop)
+Varieties: Himangi, Local hybrid varieties
+Sowing Season: Summer (Feb-March) and Kharif (June-July)
+Soil Type: Well-drained sandy loam, rich in organic matter
+Water Requirement: Medium-high, regular light irrigation
+Common Diseases: Downy mildew, Powdery mildew, Fruit fly
+Fertilizer: NPK 80:40:40 kg/ha
+Good Companion Crops: Maize (vine can use maize as natural support), Beans
+Avoid Growing With: Potato (allelopathic effect - potato can inhibit cucumber growth)
+Notes: Fast-growing summer cash crop, common in irrigated pockets
+
+====================================================
+GENERAL COMPANION PLANTING PRINCIPLES (for reference)
+====================================================
+1. Legumes (Tur, Gram, Moong, Urad, Groundnut, Soybean) fix nitrogen in soil
+   -> good to grow BEFORE or WITH nitrogen-hungry crops like Maize, Cotton, Jowar
+2. Crops from the SAME family (e.g. Tomato-Potato-Brinjal = Solanaceae) usually
+   share pests/diseases -> avoid planting close together or in immediate rotation
+3. Crops with very different water needs (e.g. Rice needs flooding, Bajra needs
+   dry soil) should never share the same field/irrigation schedule
+4. Tall crops (Maize, Sugarcane) can shade shorter crops -> only pair with
+   shade-tolerant crops, not with sun-loving ones like Sunflower
+5. Aromatic crops (Turmeric, Chilli, Onion) often act as natural pest deterrents
+   when interplanted with vegetables
+
+====================================================
+END OF FILE
+===================================================='
